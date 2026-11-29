@@ -454,10 +454,54 @@
      "text": "FX CFD market closed until Sunday ~23:00 CET; no fills possible there. Crypto weekend spreads wider than weekday; any order would cost 25 bp+ on Coinbase. Nothing to execute."
     }
    }
+  },
+  {
+   "chairman": null,
+   "decision": "HOLD. No trades, no stop changes. BTC breakout order stays armed at 65,447. Monday AM (30 Nov): rotation review, SXR8/AAPL cap drift, 5% risk headroom.",
+   "decision_table": null,
+   "file": "ic/2026-11-29-wknd.md",
+   "id": "2026-11-29-wknd",
+   "kind": "ic",
+   "markdown": "# Apex Horizon Capital — Investment Committee #7 (Weekend session)\n**Date:** Sun 29 Nov 2026, 12:18 CET (Oslo) · **Mode:** PAPER · **Session:** wknd (crypto and FX only)\n**Present:** CEO; CIO Elena Varga; Quant Dr. Kenji Mori; Macro Marcus Lindqvist; Execution Tomas Rask; CRO Sofia Brandt (speaks last)\n**Board rulings in force:** USD exposure exempt from the CIO 25% theme cap; per-position 25% cap, 2% per-trade risk, 5% total stop risk and 15% kill-switch still apply (26 Nov 08:20). 'Hybrid Super Scalping' video research-only (08:38). Hull Suite / AlphaTrend / Pivot Point SuperTrend not adopted, research backtest only (10:07).\n\n## 1. Mark (mark.py, 11:18:05 UTC = 12:18 CET)\n| Symbol | Last | Price time (CET) | UPL € | To stop | To target | Open risk € |\n|---|---|---|---|---|---|---|\n| SXR8.DE long 0.3593 | €717.94 | Fri 27 Nov 17:29 (Xetra close) | +8.95 | 10.15% | 5.20% | 24.77 |\n| APC.F long 0.7692 | €327.20 | Fri 27 Nov 18:40 (Frankfurt) | +2.68 | 7.47% | 12.62% | 18.49 |\n| EURUSD short €250 | 1.0939 | Fri 27 Nov 23:29 (FX weekend close) | +0.70 | 1.95% | 3.15% | 4.89 |\n\n- Cash €499.99 · **Equity €1,010.33** · Total P&L **+€10.33 (+1.03%)** · Day P&L €0.00 · Gross €759.64 (75.2%) · Risk at stops €48.15 (4.77%, limit 5%) · Drawdown 0.00%.\n- All legs still carry Friday closing prints (equity and FX markets shut until Sunday ~23:00 CET for FX, Monday for equities).\n- **No stops or targets hit.**\n- **BTC conditional buy:** last closed 4h bar (08:00 UTC) 59,381.12 USDT vs trigger 65,447 → **not triggered** (9.3% below). BTCUSDT 58,760.89 (Binance, 12:18 CET). Rolling 55-bar 4h Donchian high 64,603.12 / low 55,130.00; ADX 19.7 (−DI 32.1 > +DI 16.3), RSI(4h) 36.5, ATR(4h) 876.54. BTC-EUR (Coinbase) €53,751.24 at 12:18 CET. Stays armed.\n- Other crypto (12:18 CET): ETHUSDT 1,625.79 (ADX 23.0, −DI 32.3, RSI 35.0) · SOLUSDT 69.80 (ADX 14.9, RSI 40.8).\n\n## 2. Department views (crypto/FX only)\n**CIO — Elena Varga:** Book unchanged since Thursday. EURUSD sits at ~24.7% notional, on the per-position cap. Zero crypto; the breakout is the only validated crypto entry and it has moved further away. Cash stays cash.\n\n**Quant — Dr. Kenji Mori:** BTC has drifted lower again: 4h close 59,381 vs 59,832 yesterday, −DI dominance widened (32 vs 16) and ETH's ADX is now 23 on the down side — a weak downtrend starting, not a breakout setup. Our trend_breakout model is long-only on crypto, so there is no validated short signal either. Veto on any dip-buy or discretionary short. Trigger stays 65,447; no weekend re-peg.\n\n**Macro — Marcus Lindqvist:** Crypto bleeding slowly on thin weekend books; month-end on Monday can bring rebalancing flows. FX reopens Sunday ~23:00 CET; Asia's open will set EURUSD's tone for the week, USD-strength regime intact. Bull 20% (BTC reclaims 61k at month-end), base 50% (57–60k range into Monday), bear 30% (test of the 55,130 Donchian low). Bear raised 5pp. No trade request.\n\n**Execution — Tomas Rask:** FX CFD closed until ~23:00 CET; Sunday-open spreads are wide, so no FX orders should be placed into the reopen. Coinbase BTC-EUR spread ~€13 (2.4 bp) but weekend depth is thin; model 25 bp+ all-in. Nothing to execute.\n\n**CRO — Sofia Brandt (last):** Risk at stops €48.15 = 4.77%; allowance €50.52, headroom €2.37 — unchanged. No new trade fits. EURUSD is the closest stop (1.95%); a gap through 1.1157 at the Sunday reopen would cost ~€4.9 plus slippage, tolerable. Kill-switch at €858.78, drawdown zero. My standing condition remains on Monday AM's agenda: if total risk crosses 5%, rule-based trim or validated ATR trail. **Approve HOLD.**\n\n## 3. Decision\n**HOLD.** No trades, no stop changes. BTC breakout order stays armed at 65,447. Monday AM (30 Nov): rotation review, SXR8/AAPL cap drift, 5% risk headroom.\n\n## 4. Ops\n- Ledger updated by mark.py at 12:18 CET. Dashboard Page refreshed.\n",
+   "seq": 9,
+   "time": "2026-11-29T12:18:00+01:00",
+   "title": "Apex Horizon Capital — Investment Committee #7 (Weekend session)",
+   "views": {
+    "elena": {
+     "bullets": [
+      "Book unchanged since Thursday. EURUSD sits at ~24.7% notional, on the per-position cap. Zero crypto; the breakout is the only validated crypto entry and it has moved further away. Cash stays cash."
+     ],
+     "text": "Book unchanged since Thursday. EURUSD sits at ~24.7% notional, on the per-position cap. Zero crypto; the breakout is the only validated crypto entry and it has moved further away. Cash stays cash."
+    },
+    "kenji": {
+     "bullets": [
+      "BTC has drifted lower again: 4h close 59,381 vs 59,832 yesterday, −DI dominance widened (32 vs 16) and ETH's ADX is now 23 on the down side — a weak downtrend starting, not a breakout setup. Our trend_breakout model is long-only on crypto, so there is no validated short signal either. Veto on any dip-buy or discretionary short. Trigger stays 65,447; no weekend re-peg."
+     ],
+     "text": "BTC has drifted lower again: 4h close 59,381 vs 59,832 yesterday, −DI dominance widened (32 vs 16) and ETH's ADX is now 23 on the down side — a weak downtrend starting, not a breakout setup. Our trend_breakout model is long-only on crypto, so there is no validated short signal either. Veto on any dip-buy or discretionary short. Trigger stays 65,447; no weekend re-peg."
+    },
+    "marcus": {
+     "bullets": [
+      "Crypto bleeding slowly on thin weekend books; month-end on Monday can bring rebalancing flows. FX reopens Sunday ~23:00 CET; Asia's open will set EURUSD's tone for the week, USD-strength regime intact. Bull 20% (BTC reclaims 61k at month-end), base 50% (57–60k range into Monday), bear 30% (test of the 55,130 Donchian low). Bear raised 5pp. No trade request."
+     ],
+     "text": "Crypto bleeding slowly on thin weekend books; month-end on Monday can bring rebalancing flows. FX reopens Sunday ~23:00 CET; Asia's open will set EURUSD's tone for the week, USD-strength regime intact. Bull 20% (BTC reclaims 61k at month-end), base 50% (57–60k range into Monday), bear 30% (test of the 55,130 Donchian low). Bear raised 5pp. No trade request."
+    },
+    "sofia": {
+     "bullets": [
+      "Risk at stops €48.15 = 4.77%; allowance €50.52, headroom €2.37 — unchanged. No new trade fits. EURUSD is the closest stop (1.95%); a gap through 1.1157 at the Sunday reopen would cost ~€4.9 plus slippage, tolerable. Kill-switch at €858.78, drawdown zero. My standing condition remains on Monday AM's agenda: if total risk crosses 5%, rule-based trim or validated ATR trail. Approve HOLD."
+     ],
+     "text": "Risk at stops €48.15 = 4.77%; allowance €50.52, headroom €2.37 — unchanged. No new trade fits. EURUSD is the closest stop (1.95%); a gap through 1.1157 at the Sunday reopen would cost ~€4.9 plus slippage, tolerable. Kill-switch at €858.78, drawdown zero. My standing condition remains on Monday AM's agenda: if total risk crosses 5%, rule-based trim or validated ATR trail. Approve HOLD."
+    },
+    "tomas": {
+     "bullets": [
+      "FX CFD closed until ~23:00 CET; Sunday-open spreads are wide, so no FX orders should be placed into the reopen. Coinbase BTC-EUR spread ~€13 (2.4 bp) but weekend depth is thin; model 25 bp+ all-in. Nothing to execute."
+     ],
+     "text": "FX CFD closed until ~23:00 CET; Sunday-open spreads are wide, so no FX orders should be placed into the reopen. Coinbase BTC-EUR spread ~€13 (2.4 bp) but weekend depth is thin; model 25 bp+ all-in. Nothing to execute."
+    }
+   }
   }
  ],
  "meta": {
-  "as_of": "2026-11-28T11:20:45.486661+00:00",
+  "as_of": "2026-11-29T11:18:05.734348+00:00",
   "ceo": "Grok Bot 'Game Developer'",
   "chairman": "Karli",
   "generated_from": "/workspace/apex-horizon",
@@ -923,17 +967,26 @@
      "ic_title": "Apex Horizon Capital — Investment Committee #6 (Weekend session)",
      "text": "Weekend book is unchanged. EURUSD at ~24.7% notional, on the per-position cap. No crypto exposure; the only crypto entry we have validated is the breakout, and it is nowhere near. Cash stays cash.",
      "time": "2026-11-28T12:21:00+01:00"
+    },
+    {
+     "bullets": [
+      "Book unchanged since Thursday. EURUSD sits at ~24.7% notional, on the per-position cap. Zero crypto; the breakout is the only validated crypto entry and it has moved further away. Cash stays cash."
+     ],
+     "ic": "2026-11-29-wknd",
+     "ic_title": "Apex Horizon Capital — Investment Committee #7 (Weekend session)",
+     "text": "Book unchanged since Thursday. EURUSD sits at ~24.7% notional, on the per-position cap. Zero crypto; the breakout is the only validated crypto entry and it has moved further away. Cash stays cash.",
+     "time": "2026-11-29T12:18:00+01:00"
     }
    ],
    "key": "elena",
    "latest": {
     "bullets": [
-     "Weekend book is unchanged. EURUSD at ~24.7% notional, on the per-position cap. No crypto exposure; the only crypto entry we have validated is the breakout, and it is nowhere near. Cash stays cash."
+     "Book unchanged since Thursday. EURUSD sits at ~24.7% notional, on the per-position cap. Zero crypto; the breakout is the only validated crypto entry and it has moved further away. Cash stays cash."
     ],
-    "ic": "2026-11-28-wknd",
-    "ic_title": "Apex Horizon Capital — Investment Committee #6 (Weekend session)",
-    "text": "Weekend book is unchanged. EURUSD at ~24.7% notional, on the per-position cap. No crypto exposure; the only crypto entry we have validated is the breakout, and it is nowhere near. Cash stays cash.",
-    "time": "2026-11-28T12:21:00+01:00"
+    "ic": "2026-11-29-wknd",
+    "ic_title": "Apex Horizon Capital — Investment Committee #7 (Weekend session)",
+    "text": "Book unchanged since Thursday. EURUSD sits at ~24.7% notional, on the per-position cap. Zero crypto; the breakout is the only validated crypto entry and it has moved further away. Cash stays cash.",
+    "time": "2026-11-29T12:18:00+01:00"
    },
    "name": "Elena Varga",
    "role": "CIO",
@@ -1018,17 +1071,26 @@
      "ic_title": "Apex Horizon Capital — Investment Committee #6 (Weekend session)",
      "text": "BTC, ETH and SOL are all in low-ADX, −DI-dominant ranges. That is exactly the regime where our trend_breakout signal is idle and mean-reversion — which failed out of sample — would be tempting. I veto any dip-buy. The trigger stays at 65,447 (the rolling Donchian high has eased to 64,603; we do not re-peg the order on the weekend without a validated rule).",
      "time": "2026-11-28T12:21:00+01:00"
+    },
+    {
+     "bullets": [
+      "BTC has drifted lower again: 4h close 59,381 vs 59,832 yesterday, −DI dominance widened (32 vs 16) and ETH's ADX is now 23 on the down side — a weak downtrend starting, not a breakout setup. Our trend_breakout model is long-only on crypto, so there is no validated short signal either. Veto on any dip-buy or discretionary short. Trigger stays 65,447; no weekend re-peg."
+     ],
+     "ic": "2026-11-29-wknd",
+     "ic_title": "Apex Horizon Capital — Investment Committee #7 (Weekend session)",
+     "text": "BTC has drifted lower again: 4h close 59,381 vs 59,832 yesterday, −DI dominance widened (32 vs 16) and ETH's ADX is now 23 on the down side — a weak downtrend starting, not a breakout setup. Our trend_breakout model is long-only on crypto, so there is no validated short signal either. Veto on any dip-buy or discretionary short. Trigger stays 65,447; no weekend re-peg.",
+     "time": "2026-11-29T12:18:00+01:00"
     }
    ],
    "key": "kenji",
    "latest": {
     "bullets": [
-     "BTC, ETH and SOL are all in low-ADX, −DI-dominant ranges. That is exactly the regime where our trend_breakout signal is idle and mean-reversion — which failed out of sample — would be tempting. I veto any dip-buy. The trigger stays at 65,447 (the rolling Donchian high has eased to 64,603; we do not re-peg the order on the weekend without a validated rule)."
+     "BTC has drifted lower again: 4h close 59,381 vs 59,832 yesterday, −DI dominance widened (32 vs 16) and ETH's ADX is now 23 on the down side — a weak downtrend starting, not a breakout setup. Our trend_breakout model is long-only on crypto, so there is no validated short signal either. Veto on any dip-buy or discretionary short. Trigger stays 65,447; no weekend re-peg."
     ],
-    "ic": "2026-11-28-wknd",
-    "ic_title": "Apex Horizon Capital — Investment Committee #6 (Weekend session)",
-    "text": "BTC, ETH and SOL are all in low-ADX, −DI-dominant ranges. That is exactly the regime where our trend_breakout signal is idle and mean-reversion — which failed out of sample — would be tempting. I veto any dip-buy. The trigger stays at 65,447 (the rolling Donchian high has eased to 64,603; we do not re-peg the order on the weekend without a validated rule).",
-    "time": "2026-11-28T12:21:00+01:00"
+    "ic": "2026-11-29-wknd",
+    "ic_title": "Apex Horizon Capital — Investment Committee #7 (Weekend session)",
+    "text": "BTC has drifted lower again: 4h close 59,381 vs 59,832 yesterday, −DI dominance widened (32 vs 16) and ETH's ADX is now 23 on the down side — a weak downtrend starting, not a breakout setup. Our trend_breakout model is long-only on crypto, so there is no validated short signal either. Veto on any dip-buy or discretionary short. Trigger stays 65,447; no weekend re-peg.",
+    "time": "2026-11-29T12:18:00+01:00"
    },
    "name": "Dr. Kenji Mori",
    "role": "Quant",
@@ -1114,17 +1176,26 @@
      "ic_title": "Apex Horizon Capital — Investment Committee #6 (Weekend session)",
      "text": "Crypto flat-to-soft after Friday's sell-off; weekend liquidity is thin and moves tend to fade or gap Monday. FX is shut until Sunday evening; EURUSD closed Friday at 1.0939, USD-strength regime intact. Bull 25% (BTC reclaims 62k into month-end), base 50% (57–61k range through the weekend), bear 25% (break below the 55,130 Donchian low on thin books). No trade request.",
      "time": "2026-11-28T12:21:00+01:00"
+    },
+    {
+     "bullets": [
+      "Crypto bleeding slowly on thin weekend books; month-end on Monday can bring rebalancing flows. FX reopens Sunday ~23:00 CET; Asia's open will set EURUSD's tone for the week, USD-strength regime intact. Bull 20% (BTC reclaims 61k at month-end), base 50% (57–60k range into Monday), bear 30% (test of the 55,130 Donchian low). Bear raised 5pp. No trade request."
+     ],
+     "ic": "2026-11-29-wknd",
+     "ic_title": "Apex Horizon Capital — Investment Committee #7 (Weekend session)",
+     "text": "Crypto bleeding slowly on thin weekend books; month-end on Monday can bring rebalancing flows. FX reopens Sunday ~23:00 CET; Asia's open will set EURUSD's tone for the week, USD-strength regime intact. Bull 20% (BTC reclaims 61k at month-end), base 50% (57–60k range into Monday), bear 30% (test of the 55,130 Donchian low). Bear raised 5pp. No trade request.",
+     "time": "2026-11-29T12:18:00+01:00"
     }
    ],
    "key": "marcus",
    "latest": {
     "bullets": [
-     "Crypto flat-to-soft after Friday's sell-off; weekend liquidity is thin and moves tend to fade or gap Monday. FX is shut until Sunday evening; EURUSD closed Friday at 1.0939, USD-strength regime intact. Bull 25% (BTC reclaims 62k into month-end), base 50% (57–61k range through the weekend), bear 25% (break below the 55,130 Donchian low on thin books). No trade request."
+     "Crypto bleeding slowly on thin weekend books; month-end on Monday can bring rebalancing flows. FX reopens Sunday ~23:00 CET; Asia's open will set EURUSD's tone for the week, USD-strength regime intact. Bull 20% (BTC reclaims 61k at month-end), base 50% (57–60k range into Monday), bear 30% (test of the 55,130 Donchian low). Bear raised 5pp. No trade request."
     ],
-    "ic": "2026-11-28-wknd",
-    "ic_title": "Apex Horizon Capital — Investment Committee #6 (Weekend session)",
-    "text": "Crypto flat-to-soft after Friday's sell-off; weekend liquidity is thin and moves tend to fade or gap Monday. FX is shut until Sunday evening; EURUSD closed Friday at 1.0939, USD-strength regime intact. Bull 25% (BTC reclaims 62k into month-end), base 50% (57–61k range through the weekend), bear 25% (break below the 55,130 Donchian low on thin books). No trade request.",
-    "time": "2026-11-28T12:21:00+01:00"
+    "ic": "2026-11-29-wknd",
+    "ic_title": "Apex Horizon Capital — Investment Committee #7 (Weekend session)",
+    "text": "Crypto bleeding slowly on thin weekend books; month-end on Monday can bring rebalancing flows. FX reopens Sunday ~23:00 CET; Asia's open will set EURUSD's tone for the week, USD-strength regime intact. Bull 20% (BTC reclaims 61k at month-end), base 50% (57–60k range into Monday), bear 30% (test of the 55,130 Donchian low). Bear raised 5pp. No trade request.",
+    "time": "2026-11-29T12:18:00+01:00"
    },
    "name": "Marcus Lindqvist",
    "role": "Macro",
@@ -1218,17 +1289,26 @@
      "ic_title": "Apex Horizon Capital — Investment Committee #6 (Weekend session)",
      "text": "Risk at stops €48.15 = 4.77%; allowance €50.52, headroom €2.37. No new trade fits under the 5% line. The rise is from the SXR8 gain widening its distance to stop, not new risk. My standing condition: if total risk crosses 5% at a session, I require a rule-based trim or a validated ATR trail at that IC — flagged for Monday AM, where equity markets are open and it can be acted on. Every position stopped, drawdown zero, kill-switch at €858.78. Approve HOLD.",
      "time": "2026-11-28T12:21:00+01:00"
+    },
+    {
+     "bullets": [
+      "Risk at stops €48.15 = 4.77%; allowance €50.52, headroom €2.37 — unchanged. No new trade fits. EURUSD is the closest stop (1.95%); a gap through 1.1157 at the Sunday reopen would cost ~€4.9 plus slippage, tolerable. Kill-switch at €858.78, drawdown zero. My standing condition remains on Monday AM's agenda: if total risk crosses 5%, rule-based trim or validated ATR trail. Approve HOLD."
+     ],
+     "ic": "2026-11-29-wknd",
+     "ic_title": "Apex Horizon Capital — Investment Committee #7 (Weekend session)",
+     "text": "Risk at stops €48.15 = 4.77%; allowance €50.52, headroom €2.37 — unchanged. No new trade fits. EURUSD is the closest stop (1.95%); a gap through 1.1157 at the Sunday reopen would cost ~€4.9 plus slippage, tolerable. Kill-switch at €858.78, drawdown zero. My standing condition remains on Monday AM's agenda: if total risk crosses 5%, rule-based trim or validated ATR trail. Approve HOLD.",
+     "time": "2026-11-29T12:18:00+01:00"
     }
    ],
    "key": "sofia",
    "latest": {
     "bullets": [
-     "Risk at stops €48.15 = 4.77%; allowance €50.52, headroom €2.37. No new trade fits under the 5% line. The rise is from the SXR8 gain widening its distance to stop, not new risk. My standing condition: if total risk crosses 5% at a session, I require a rule-based trim or a validated ATR trail at that IC — flagged for Monday AM, where equity markets are open and it can be acted on. Every position stopped, drawdown zero, kill-switch at €858.78. Approve HOLD."
+     "Risk at stops €48.15 = 4.77%; allowance €50.52, headroom €2.37 — unchanged. No new trade fits. EURUSD is the closest stop (1.95%); a gap through 1.1157 at the Sunday reopen would cost ~€4.9 plus slippage, tolerable. Kill-switch at €858.78, drawdown zero. My standing condition remains on Monday AM's agenda: if total risk crosses 5%, rule-based trim or validated ATR trail. Approve HOLD."
     ],
-    "ic": "2026-11-28-wknd",
-    "ic_title": "Apex Horizon Capital — Investment Committee #6 (Weekend session)",
-    "text": "Risk at stops €48.15 = 4.77%; allowance €50.52, headroom €2.37. No new trade fits under the 5% line. The rise is from the SXR8 gain widening its distance to stop, not new risk. My standing condition: if total risk crosses 5% at a session, I require a rule-based trim or a validated ATR trail at that IC — flagged for Monday AM, where equity markets are open and it can be acted on. Every position stopped, drawdown zero, kill-switch at €858.78. Approve HOLD.",
-    "time": "2026-11-28T12:21:00+01:00"
+    "ic": "2026-11-29-wknd",
+    "ic_title": "Apex Horizon Capital — Investment Committee #7 (Weekend session)",
+    "text": "Risk at stops €48.15 = 4.77%; allowance €50.52, headroom €2.37 — unchanged. No new trade fits. EURUSD is the closest stop (1.95%); a gap through 1.1157 at the Sunday reopen would cost ~€4.9 plus slippage, tolerable. Kill-switch at €858.78, drawdown zero. My standing condition remains on Monday AM's agenda: if total risk crosses 5%, rule-based trim or validated ATR trail. Approve HOLD.",
+    "time": "2026-11-29T12:18:00+01:00"
    },
    "name": "Sofia Brandt",
    "role": "CRO",
@@ -1315,17 +1395,26 @@
      "ic_title": "Apex Horizon Capital — Investment Committee #6 (Weekend session)",
      "text": "FX CFD market closed until Sunday ~23:00 CET; no fills possible there. Crypto weekend spreads wider than weekday; any order would cost 25 bp+ on Coinbase. Nothing to execute.",
      "time": "2026-11-28T12:21:00+01:00"
+    },
+    {
+     "bullets": [
+      "FX CFD closed until ~23:00 CET; Sunday-open spreads are wide, so no FX orders should be placed into the reopen. Coinbase BTC-EUR spread ~€13 (2.4 bp) but weekend depth is thin; model 25 bp+ all-in. Nothing to execute."
+     ],
+     "ic": "2026-11-29-wknd",
+     "ic_title": "Apex Horizon Capital — Investment Committee #7 (Weekend session)",
+     "text": "FX CFD closed until ~23:00 CET; Sunday-open spreads are wide, so no FX orders should be placed into the reopen. Coinbase BTC-EUR spread ~€13 (2.4 bp) but weekend depth is thin; model 25 bp+ all-in. Nothing to execute.",
+     "time": "2026-11-29T12:18:00+01:00"
     }
    ],
    "key": "tomas",
    "latest": {
     "bullets": [
-     "FX CFD market closed until Sunday ~23:00 CET; no fills possible there. Crypto weekend spreads wider than weekday; any order would cost 25 bp+ on Coinbase. Nothing to execute."
+     "FX CFD closed until ~23:00 CET; Sunday-open spreads are wide, so no FX orders should be placed into the reopen. Coinbase BTC-EUR spread ~€13 (2.4 bp) but weekend depth is thin; model 25 bp+ all-in. Nothing to execute."
     ],
-    "ic": "2026-11-28-wknd",
-    "ic_title": "Apex Horizon Capital — Investment Committee #6 (Weekend session)",
-    "text": "FX CFD market closed until Sunday ~23:00 CET; no fills possible there. Crypto weekend spreads wider than weekday; any order would cost 25 bp+ on Coinbase. Nothing to execute.",
-    "time": "2026-11-28T12:21:00+01:00"
+    "ic": "2026-11-29-wknd",
+    "ic_title": "Apex Horizon Capital — Investment Committee #7 (Weekend session)",
+    "text": "FX CFD closed until ~23:00 CET; Sunday-open spreads are wide, so no FX orders should be placed into the reopen. Coinbase BTC-EUR spread ~€13 (2.4 bp) but weekend depth is thin; model 25 bp+ all-in. Nothing to execute.",
+    "time": "2026-11-29T12:18:00+01:00"
    },
    "name": "Tomas Rask",
    "role": "Execution",

@@ -42,6 +42,11 @@
     "drawdown_pct": 0.0,
     "equity": 1010.33,
     "time": "2026-11-28T11:20:45.486661+00:00"
+   },
+   {
+    "drawdown_pct": 0.0,
+    "equity": 1010.33,
+    "time": "2026-11-29T11:18:05.734348+00:00"
    }
   ],
   "firm": "Apex Horizon Capital",
@@ -64,8 +69,8 @@
    {
     "created": "2026-11-26T07:14:35.530156+00:00",
     "last_check": {
-     "last_closed_4h": 59832.0,
-     "time": "2026-11-28T11:20:45.486661+00:00"
+     "last_closed_4h": 59381.12,
+     "time": "2026-11-29T11:18:05.734348+00:00"
     },
     "max_size_eur": 250,
     "ref_price_at_creation": [
@@ -261,7 +266,7 @@
   ]
  },
  "meta": {
-  "as_of": "2026-11-28T11:20:45.486661+00:00",
+  "as_of": "2026-11-29T11:18:05.734348+00:00",
   "ceo": "Grok Bot 'Game Developer'",
   "chairman": "Karli",
   "generated_from": "/workspace/apex-horizon",
