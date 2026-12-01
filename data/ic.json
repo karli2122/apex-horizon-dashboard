@@ -586,10 +586,54 @@
      "text": "A stop amendment costs nothing at a Trade Republic-type broker; no fill to model. SXR8 has a clean live Xetra print (15:48), so the ATR basis is current. Trim uneconomic as before. Nothing to execute."
     }
    }
+  },
+  {
+   "chairman": null,
+   "decision": "- HOLD. No buys, sells, stop or target changes. BTC breakout order stays armed at 65,447 USDT. - Watch: SXR8 weight (trim if >26.5%), EURUSD target 1.05938 (2.91% away) and stop 1.11566 (2.20% away), BTC trigger (8.1% away).",
+   "decision_table": null,
+   "file": "ic/2026-12-01-am.md",
+   "id": "2026-12-01-am",
+   "kind": "ic",
+   "markdown": "# Apex Horizon Capital — Investment Committee #10 (AM)\n**Date:** Tue 1 Dec 2026, 08:56 CET (Oslo) · **Mode:** PAPER · **Session:** am\n**Present:** CEO; CIO Elena Varga; Quant Dr. Kenji Mori; Macro Marcus Lindqvist; Execution Tomas Rask; CRO Sofia Brandt (speaks last)\n**Board rulings in force:** USD exposure exempt from the CIO 25% theme cap; per-position 25% cap, 2% per-trade risk, 5% total stop risk and 15% kill-switch still apply (26 Nov 08:20). 'Hybrid Super Scalping' video research-only (08:38). Hull Suite / AlphaTrend / Pivot Point SuperTrend not adopted, research backtest only (10:07).\n\n## 1. Mark (mark.py, 07:56:20 UTC = 08:56 CET)\n| Symbol | Last | Price time (CET) | UPL € | To stop | To target | Open risk € |\n|---|---|---|---|---|---|---|\n| SXR8.DE long 0.3593 | €727.88 | Mon 30 Nov 17:29 (Xetra close; Xetra opens 09:00) | +12.52 | 5.75% | 3.77% | 15.22 |\n| APC.F long 0.7692 | €324.70 | Tue 1 Dec 08:34 (Frankfurt/Tradegate pre-US) | +0.76 | 6.65% | 13.48% | 16.57 |\n| EURUSD short €250 | 1.09110 | Tue 1 Dec 08:55 | +1.33 | 2.20% | 2.91% | 5.50 |\n\n- Cash €499.99 · **Equity €1,012.61** · Total P&L **+€12.61 (+1.26%)** · Day P&L −€4.14 (−0.41%) · Gross €761.29 (75.2%) · Drawdown −0.41% from €1,016.75 peak · Kill-switch €864.24.\n- **No stops or targets hit. No trades.**\n- Risk at stops **€37.29 = 3.68%** (limit 5% = €50.63; headroom €13.34).\n- **BTC conditional buy:** last closed 4h bar (00:00–04:00 UTC) 60,567.19 USDT vs trigger 65,447 → **not triggered** (8.1% below). BTCUSDT ~60,630 (Binance, 08:56 CET); BTC-EUR €55,521.05 (Coinbase, 08:56 CET). 55-bar 4h Donchian 64,603.12 / 57,300.38; ADX 18.7 (+DI 19.4, −DI 23.2), RSI(4h) 55.7, ATR(4h) 1,081.9. Stays armed.\n- Other crypto: ETHUSDT 1,700.79 (ADX 20.7, ±DI 21.6/21.8, RSI 57.8) · SOLUSDT 73.03 (ADX 14.6, RSI 58.1).\n\n## 2. Department views\n**CIO — Elena Varga:** Weights: SXR8 25.83% (below my 26.5% trim trigger), APC.F 24.66%, EURUSD 24.69% notional, cash 49.4%. Apple gave back €4.30 on the Frankfurt pre-market line; it's noise inside an intact relative-strength trend. I'd like to put some of the 49% cash to work, but I have no validated idea that clears the Quant, so I won't push a discretionary one.\n\n**Quant — Dr. Kenji Mori:** Nothing validated has fired. The month-end rotation was done yesterday; SXR8 stays. BTC recovered about 1,200 USDT overnight and +DI is closing on −DI, but the trigger is 8.1% away and ADX is under 20 — no breakout. I veto pre-empting the breakout and I veto any dip-buy in ETH or SOL. Stops stay where the rule puts them; no trail is due (SXR8 hasn't printed a new high since the trail, and the feed still shows Monday's close).\n\n**Macro — Marcus Lindqvist:** EURUSD bounced from 1.0883 to 1.0911, a normal pullback in a USD-strength trend, still 2.2% inside the stop. Crypto stabilised (BTC back above 60.5k). December opens with US data risk later in the week. Bull 25% (risk-on carries, BTC tests 62–64k), base 50% (ranges), bear 25% (equity pullback, EURUSD squeeze to 1.10+). No trade request.\n\n**Execution — Tomas Rask:** SXR8 is on Monday's 17:29 close until Xetra opens at 09:00; APC.F is a thin Tradegate pre-market print, so the mark is indicative. Nothing to execute; no fills or amendments to model. Costs unchanged.\n\n**CRO — Sofia Brandt (last):** Every position has a stop. Total risk at stops is 3.68%, comfortably under 5%; largest single risk €16.57 (APC.F), under the €20 cap. Drawdown −0.41%, nowhere near the −15% kill-switch at €864.24. I'd accept new risk up to €13.34 total if a validated signal appears, but nothing has. **HOLD.**\n\n## 3. Decision\n- **HOLD. No buys, sells, stop or target changes.** BTC breakout order stays armed at 65,447 USDT.\n- Watch: SXR8 weight (trim if >26.5%), EURUSD target 1.05938 (2.91% away) and stop 1.11566 (2.20% away), BTC trigger (8.1% away).\n\n## 4. Ops\n- Ledger updated by mark.py at 08:56 CET.\n",
+   "seq": 12,
+   "time": "2026-12-01T08:56:00+01:00",
+   "title": "Apex Horizon Capital — Investment Committee #10 (AM)",
+   "views": {
+    "elena": {
+     "bullets": [
+      "Weights: SXR8 25.83% (below my 26.5% trim trigger), APC.F 24.66%, EURUSD 24.69% notional, cash 49.4%. Apple gave back €4.30 on the Frankfurt pre-market line; it's noise inside an intact relative-strength trend. I'd like to put some of the 49% cash to work, but I have no validated idea that clears the Quant, so I won't push a discretionary one."
+     ],
+     "text": "Weights: SXR8 25.83% (below my 26.5% trim trigger), APC.F 24.66%, EURUSD 24.69% notional, cash 49.4%. Apple gave back €4.30 on the Frankfurt pre-market line; it's noise inside an intact relative-strength trend. I'd like to put some of the 49% cash to work, but I have no validated idea that clears the Quant, so I won't push a discretionary one."
+    },
+    "kenji": {
+     "bullets": [
+      "Nothing validated has fired. The month-end rotation was done yesterday; SXR8 stays. BTC recovered about 1,200 USDT overnight and +DI is closing on −DI, but the trigger is 8.1% away and ADX is under 20 — no breakout. I veto pre-empting the breakout and I veto any dip-buy in ETH or SOL. Stops stay where the rule puts them; no trail is due (SXR8 hasn't printed a new high since the trail, and the feed still shows Monday's close)."
+     ],
+     "text": "Nothing validated has fired. The month-end rotation was done yesterday; SXR8 stays. BTC recovered about 1,200 USDT overnight and +DI is closing on −DI, but the trigger is 8.1% away and ADX is under 20 — no breakout. I veto pre-empting the breakout and I veto any dip-buy in ETH or SOL. Stops stay where the rule puts them; no trail is due (SXR8 hasn't printed a new high since the trail, and the feed still shows Monday's close)."
+    },
+    "marcus": {
+     "bullets": [
+      "EURUSD bounced from 1.0883 to 1.0911, a normal pullback in a USD-strength trend, still 2.2% inside the stop. Crypto stabilised (BTC back above 60.5k). December opens with US data risk later in the week. Bull 25% (risk-on carries, BTC tests 62–64k), base 50% (ranges), bear 25% (equity pullback, EURUSD squeeze to 1.10+). No trade request."
+     ],
+     "text": "EURUSD bounced from 1.0883 to 1.0911, a normal pullback in a USD-strength trend, still 2.2% inside the stop. Crypto stabilised (BTC back above 60.5k). December opens with US data risk later in the week. Bull 25% (risk-on carries, BTC tests 62–64k), base 50% (ranges), bear 25% (equity pullback, EURUSD squeeze to 1.10+). No trade request."
+    },
+    "sofia": {
+     "bullets": [
+      "Every position has a stop. Total risk at stops is 3.68%, comfortably under 5%; largest single risk €16.57 (APC.F), under the €20 cap. Drawdown −0.41%, nowhere near the −15% kill-switch at €864.24. I'd accept new risk up to €13.34 total if a validated signal appears, but nothing has. HOLD."
+     ],
+     "text": "Every position has a stop. Total risk at stops is 3.68%, comfortably under 5%; largest single risk €16.57 (APC.F), under the €20 cap. Drawdown −0.41%, nowhere near the −15% kill-switch at €864.24. I'd accept new risk up to €13.34 total if a validated signal appears, but nothing has. HOLD."
+    },
+    "tomas": {
+     "bullets": [
+      "SXR8 is on Monday's 17:29 close until Xetra opens at 09:00; APC.F is a thin Tradegate pre-market print, so the mark is indicative. Nothing to execute; no fills or amendments to model. Costs unchanged."
+     ],
+     "text": "SXR8 is on Monday's 17:29 close until Xetra opens at 09:00; APC.F is a thin Tradegate pre-market print, so the mark is indicative. Nothing to execute; no fills or amendments to model. Costs unchanged."
+    }
+   }
   }
  ],
  "meta": {
-  "as_of": "2026-11-30T15:04:41.883671+00:00",
+  "as_of": "2026-12-01T07:56:20.887024+00:00",
   "ceo": "Grok Bot 'Game Developer'",
   "chairman": "Karli",
   "generated_from": "/workspace/apex-horizon",
@@ -1082,17 +1126,26 @@
      "ic_title": "Apex Horizon Capital — Investment Committee #9 (PM)",
      "text": "Rotation confirms SXR8; nothing to switch. SXR8 weight is 25.74% (€7.5 over the cap), APC.F 24.89%, EURUSD 24.59% notional, cash 49.2%. A €7.5 trim costs €1 = 13% of the trade, still churn. I accept a stop trail as the fix for the risk line and keep the cap drift on watch: if SXR8 passes 26.5% I want the trim regardless of fee.",
      "time": "2026-11-30T16:04:00+01:00"
+    },
+    {
+     "bullets": [
+      "Weights: SXR8 25.83% (below my 26.5% trim trigger), APC.F 24.66%, EURUSD 24.69% notional, cash 49.4%. Apple gave back €4.30 on the Frankfurt pre-market line; it's noise inside an intact relative-strength trend. I'd like to put some of the 49% cash to work, but I have no validated idea that clears the Quant, so I won't push a discretionary one."
+     ],
+     "ic": "2026-12-01-am",
+     "ic_title": "Apex Horizon Capital — Investment Committee #10 (AM)",
+     "text": "Weights: SXR8 25.83% (below my 26.5% trim trigger), APC.F 24.66%, EURUSD 24.69% notional, cash 49.4%. Apple gave back €4.30 on the Frankfurt pre-market line; it's noise inside an intact relative-strength trend. I'd like to put some of the 49% cash to work, but I have no validated idea that clears the Quant, so I won't push a discretionary one.",
+     "time": "2026-12-01T08:56:00+01:00"
     }
    ],
    "key": "elena",
    "latest": {
     "bullets": [
-     "Rotation confirms SXR8; nothing to switch. SXR8 weight is 25.74% (€7.5 over the cap), APC.F 24.89%, EURUSD 24.59% notional, cash 49.2%. A €7.5 trim costs €1 = 13% of the trade, still churn. I accept a stop trail as the fix for the risk line and keep the cap drift on watch: if SXR8 passes 26.5% I want the trim regardless of fee."
+     "Weights: SXR8 25.83% (below my 26.5% trim trigger), APC.F 24.66%, EURUSD 24.69% notional, cash 49.4%. Apple gave back €4.30 on the Frankfurt pre-market line; it's noise inside an intact relative-strength trend. I'd like to put some of the 49% cash to work, but I have no validated idea that clears the Quant, so I won't push a discretionary one."
     ],
-    "ic": "2026-11-30-pm",
-    "ic_title": "Apex Horizon Capital — Investment Committee #9 (PM)",
-    "text": "Rotation confirms SXR8; nothing to switch. SXR8 weight is 25.74% (€7.5 over the cap), APC.F 24.89%, EURUSD 24.59% notional, cash 49.2%. A €7.5 trim costs €1 = 13% of the trade, still churn. I accept a stop trail as the fix for the risk line and keep the cap drift on watch: if SXR8 passes 26.5% I want the trim regardless of fee.",
-    "time": "2026-11-30T16:04:00+01:00"
+    "ic": "2026-12-01-am",
+    "ic_title": "Apex Horizon Capital — Investment Committee #10 (AM)",
+    "text": "Weights: SXR8 25.83% (below my 26.5% trim trigger), APC.F 24.66%, EURUSD 24.69% notional, cash 49.4%. Apple gave back €4.30 on the Frankfurt pre-market line; it's noise inside an intact relative-strength trend. I'd like to put some of the 49% cash to work, but I have no validated idea that clears the Quant, so I won't push a discretionary one.",
+    "time": "2026-12-01T08:56:00+01:00"
    },
    "name": "Elena Varga",
    "role": "CIO",
@@ -1204,17 +1257,26 @@
      "ic_title": "Apex Horizon Capital — Investment Committee #9 (PM)",
      "text": "The rotation was run on live Monday prints as I asked; SXR8 wins by 0.2pp over EUNL — same exposure, no switch. On risk: the IC #1 exit rule says stops may be trailed up to 2.5×ATR and never loosened. Trailing SXR8 to 728.36 − 2.5×16.03 = 688.30 is inside the validated rule, so no veto. I object to also trailing APC.F today — not needed for the 5% line, and I don't want discretionary tightening dressed up as rule. Crypto: −DI dominant, no breakout; trigger stays 65,447. Veto on any discretionary crypto entry.",
      "time": "2026-11-30T16:04:00+01:00"
+    },
+    {
+     "bullets": [
+      "Nothing validated has fired. The month-end rotation was done yesterday; SXR8 stays. BTC recovered about 1,200 USDT overnight and +DI is closing on −DI, but the trigger is 8.1% away and ADX is under 20 — no breakout. I veto pre-empting the breakout and I veto any dip-buy in ETH or SOL. Stops stay where the rule puts them; no trail is due (SXR8 hasn't printed a new high since the trail, and the feed still shows Monday's close)."
+     ],
+     "ic": "2026-12-01-am",
+     "ic_title": "Apex Horizon Capital — Investment Committee #10 (AM)",
+     "text": "Nothing validated has fired. The month-end rotation was done yesterday; SXR8 stays. BTC recovered about 1,200 USDT overnight and +DI is closing on −DI, but the trigger is 8.1% away and ADX is under 20 — no breakout. I veto pre-empting the breakout and I veto any dip-buy in ETH or SOL. Stops stay where the rule puts them; no trail is due (SXR8 hasn't printed a new high since the trail, and the feed still shows Monday's close).",
+     "time": "2026-12-01T08:56:00+01:00"
     }
    ],
    "key": "kenji",
    "latest": {
     "bullets": [
-     "The rotation was run on live Monday prints as I asked; SXR8 wins by 0.2pp over EUNL — same exposure, no switch. On risk: the IC #1 exit rule says stops may be trailed up to 2.5×ATR and never loosened. Trailing SXR8 to 728.36 − 2.5×16.03 = 688.30 is inside the validated rule, so no veto. I object to also trailing APC.F today — not needed for the 5% line, and I don't want discretionary tightening dressed up as rule. Crypto: −DI dominant, no breakout; trigger stays 65,447. Veto on any discretionary crypto entry."
+     "Nothing validated has fired. The month-end rotation was done yesterday; SXR8 stays. BTC recovered about 1,200 USDT overnight and +DI is closing on −DI, but the trigger is 8.1% away and ADX is under 20 — no breakout. I veto pre-empting the breakout and I veto any dip-buy in ETH or SOL. Stops stay where the rule puts them; no trail is due (SXR8 hasn't printed a new high since the trail, and the feed still shows Monday's close)."
     ],
-    "ic": "2026-11-30-pm",
-    "ic_title": "Apex Horizon Capital — Investment Committee #9 (PM)",
-    "text": "The rotation was run on live Monday prints as I asked; SXR8 wins by 0.2pp over EUNL — same exposure, no switch. On risk: the IC #1 exit rule says stops may be trailed up to 2.5×ATR and never loosened. Trailing SXR8 to 728.36 − 2.5×16.03 = 688.30 is inside the validated rule, so no veto. I object to also trailing APC.F today — not needed for the 5% line, and I don't want discretionary tightening dressed up as rule. Crypto: −DI dominant, no breakout; trigger stays 65,447. Veto on any discretionary crypto entry.",
-    "time": "2026-11-30T16:04:00+01:00"
+    "ic": "2026-12-01-am",
+    "ic_title": "Apex Horizon Capital — Investment Committee #10 (AM)",
+    "text": "Nothing validated has fired. The month-end rotation was done yesterday; SXR8 stays. BTC recovered about 1,200 USDT overnight and +DI is closing on −DI, but the trigger is 8.1% away and ADX is under 20 — no breakout. I veto pre-empting the breakout and I veto any dip-buy in ETH or SOL. Stops stay where the rule puts them; no trail is due (SXR8 hasn't printed a new high since the trail, and the feed still shows Monday's close).",
+    "time": "2026-12-01T08:56:00+01:00"
    },
    "name": "Dr. Kenji Mori",
    "role": "Quant",
@@ -1327,17 +1389,26 @@
      "ic_title": "Apex Horizon Capital — Investment Committee #9 (PM)",
      "text": "EURUSD extended lower to 1.0883 — USD-strength regime intact, short now 2.65% from target. US equities firm into month-end; crypto softer (BTC −1.2% on the day, −DI rising). Bull 25% (month-end risk-on, BTC reclaims 61k), base 50% (ranges), bear 25% (equity reversal, BTC tests 57,300 then 55,130). No trade request.",
      "time": "2026-11-30T16:04:00+01:00"
+    },
+    {
+     "bullets": [
+      "EURUSD bounced from 1.0883 to 1.0911, a normal pullback in a USD-strength trend, still 2.2% inside the stop. Crypto stabilised (BTC back above 60.5k). December opens with US data risk later in the week. Bull 25% (risk-on carries, BTC tests 62–64k), base 50% (ranges), bear 25% (equity pullback, EURUSD squeeze to 1.10+). No trade request."
+     ],
+     "ic": "2026-12-01-am",
+     "ic_title": "Apex Horizon Capital — Investment Committee #10 (AM)",
+     "text": "EURUSD bounced from 1.0883 to 1.0911, a normal pullback in a USD-strength trend, still 2.2% inside the stop. Crypto stabilised (BTC back above 60.5k). December opens with US data risk later in the week. Bull 25% (risk-on carries, BTC tests 62–64k), base 50% (ranges), bear 25% (equity pullback, EURUSD squeeze to 1.10+). No trade request.",
+     "time": "2026-12-01T08:56:00+01:00"
     }
    ],
    "key": "marcus",
    "latest": {
     "bullets": [
-     "EURUSD extended lower to 1.0883 — USD-strength regime intact, short now 2.65% from target. US equities firm into month-end; crypto softer (BTC −1.2% on the day, −DI rising). Bull 25% (month-end risk-on, BTC reclaims 61k), base 50% (ranges), bear 25% (equity reversal, BTC tests 57,300 then 55,130). No trade request."
+     "EURUSD bounced from 1.0883 to 1.0911, a normal pullback in a USD-strength trend, still 2.2% inside the stop. Crypto stabilised (BTC back above 60.5k). December opens with US data risk later in the week. Bull 25% (risk-on carries, BTC tests 62–64k), base 50% (ranges), bear 25% (equity pullback, EURUSD squeeze to 1.10+). No trade request."
     ],
-    "ic": "2026-11-30-pm",
-    "ic_title": "Apex Horizon Capital — Investment Committee #9 (PM)",
-    "text": "EURUSD extended lower to 1.0883 — USD-strength regime intact, short now 2.65% from target. US equities firm into month-end; crypto softer (BTC −1.2% on the day, −DI rising). Bull 25% (month-end risk-on, BTC reclaims 61k), base 50% (ranges), bear 25% (equity reversal, BTC tests 57,300 then 55,130). No trade request.",
-    "time": "2026-11-30T16:04:00+01:00"
+    "ic": "2026-12-01-am",
+    "ic_title": "Apex Horizon Capital — Investment Committee #10 (AM)",
+    "text": "EURUSD bounced from 1.0883 to 1.0911, a normal pullback in a USD-strength trend, still 2.2% inside the stop. Crypto stabilised (BTC back above 60.5k). December opens with US data risk later in the week. Bull 25% (risk-on carries, BTC tests 62–64k), base 50% (ranges), bear 25% (equity pullback, EURUSD squeeze to 1.10+). No trade request.",
+    "time": "2026-12-01T08:56:00+01:00"
    },
    "name": "Marcus Lindqvist",
    "role": "Macro",
@@ -1458,17 +1529,26 @@
      "ic_title": "Apex Horizon Capital — Investment Committee #9 (PM)",
      "text": "Total risk at stops was 5.36% — over my 5% hard limit, so my standing condition triggers this session. The rule-based SXR8 trail to 688.30 cuts its open risk from €28.51 to €15.39 and the book to €41.41 = 4.07% (headroom €9.43). A stop-out at 688.30 now costs about −€4 versus cost, near breakeven. Every position has a stop, drawdown zero, kill-switch €864.24. Approve: trail SXR8 stop 651.79 → 688.30; otherwise HOLD. No new risk.",
      "time": "2026-11-30T16:04:00+01:00"
+    },
+    {
+     "bullets": [
+      "Every position has a stop. Total risk at stops is 3.68%, comfortably under 5%; largest single risk €16.57 (APC.F), under the €20 cap. Drawdown −0.41%, nowhere near the −15% kill-switch at €864.24. I'd accept new risk up to €13.34 total if a validated signal appears, but nothing has. HOLD."
+     ],
+     "ic": "2026-12-01-am",
+     "ic_title": "Apex Horizon Capital — Investment Committee #10 (AM)",
+     "text": "Every position has a stop. Total risk at stops is 3.68%, comfortably under 5%; largest single risk €16.57 (APC.F), under the €20 cap. Drawdown −0.41%, nowhere near the −15% kill-switch at €864.24. I'd accept new risk up to €13.34 total if a validated signal appears, but nothing has. HOLD.",
+     "time": "2026-12-01T08:56:00+01:00"
     }
    ],
    "key": "sofia",
    "latest": {
     "bullets": [
-     "Total risk at stops was 5.36% — over my 5% hard limit, so my standing condition triggers this session. The rule-based SXR8 trail to 688.30 cuts its open risk from €28.51 to €15.39 and the book to €41.41 = 4.07% (headroom €9.43). A stop-out at 688.30 now costs about −€4 versus cost, near breakeven. Every position has a stop, drawdown zero, kill-switch €864.24. Approve: trail SXR8 stop 651.79 → 688.30; otherwise HOLD. No new risk."
+     "Every position has a stop. Total risk at stops is 3.68%, comfortably under 5%; largest single risk €16.57 (APC.F), under the €20 cap. Drawdown −0.41%, nowhere near the −15% kill-switch at €864.24. I'd accept new risk up to €13.34 total if a validated signal appears, but nothing has. HOLD."
     ],
-    "ic": "2026-11-30-pm",
-    "ic_title": "Apex Horizon Capital — Investment Committee #9 (PM)",
-    "text": "Total risk at stops was 5.36% — over my 5% hard limit, so my standing condition triggers this session. The rule-based SXR8 trail to 688.30 cuts its open risk from €28.51 to €15.39 and the book to €41.41 = 4.07% (headroom €9.43). A stop-out at 688.30 now costs about −€4 versus cost, near breakeven. Every position has a stop, drawdown zero, kill-switch €864.24. Approve: trail SXR8 stop 651.79 → 688.30; otherwise HOLD. No new risk.",
-    "time": "2026-11-30T16:04:00+01:00"
+    "ic": "2026-12-01-am",
+    "ic_title": "Apex Horizon Capital — Investment Committee #10 (AM)",
+    "text": "Every position has a stop. Total risk at stops is 3.68%, comfortably under 5%; largest single risk €16.57 (APC.F), under the €20 cap. Drawdown −0.41%, nowhere near the −15% kill-switch at €864.24. I'd accept new risk up to €13.34 total if a validated signal appears, but nothing has. HOLD.",
+    "time": "2026-12-01T08:56:00+01:00"
    },
    "name": "Sofia Brandt",
    "role": "CRO",
@@ -1582,17 +1662,26 @@
      "ic_title": "Apex Horizon Capital — Investment Committee #9 (PM)",
      "text": "A stop amendment costs nothing at a Trade Republic-type broker; no fill to model. SXR8 has a clean live Xetra print (15:48), so the ATR basis is current. Trim uneconomic as before. Nothing to execute.",
      "time": "2026-11-30T16:04:00+01:00"
+    },
+    {
+     "bullets": [
+      "SXR8 is on Monday's 17:29 close until Xetra opens at 09:00; APC.F is a thin Tradegate pre-market print, so the mark is indicative. Nothing to execute; no fills or amendments to model. Costs unchanged."
+     ],
+     "ic": "2026-12-01-am",
+     "ic_title": "Apex Horizon Capital — Investment Committee #10 (AM)",
+     "text": "SXR8 is on Monday's 17:29 close until Xetra opens at 09:00; APC.F is a thin Tradegate pre-market print, so the mark is indicative. Nothing to execute; no fills or amendments to model. Costs unchanged.",
+     "time": "2026-12-01T08:56:00+01:00"
     }
    ],
    "key": "tomas",
    "latest": {
     "bullets": [
-     "A stop amendment costs nothing at a Trade Republic-type broker; no fill to model. SXR8 has a clean live Xetra print (15:48), so the ATR basis is current. Trim uneconomic as before. Nothing to execute."
+     "SXR8 is on Monday's 17:29 close until Xetra opens at 09:00; APC.F is a thin Tradegate pre-market print, so the mark is indicative. Nothing to execute; no fills or amendments to model. Costs unchanged."
     ],
-    "ic": "2026-11-30-pm",
-    "ic_title": "Apex Horizon Capital — Investment Committee #9 (PM)",
-    "text": "A stop amendment costs nothing at a Trade Republic-type broker; no fill to model. SXR8 has a clean live Xetra print (15:48), so the ATR basis is current. Trim uneconomic as before. Nothing to execute.",
-    "time": "2026-11-30T16:04:00+01:00"
+    "ic": "2026-12-01-am",
+    "ic_title": "Apex Horizon Capital — Investment Committee #10 (AM)",
+    "text": "SXR8 is on Monday's 17:29 close until Xetra opens at 09:00; APC.F is a thin Tradegate pre-market print, so the mark is indicative. Nothing to execute; no fills or amendments to model. Costs unchanged.",
+    "time": "2026-12-01T08:56:00+01:00"
    },
    "name": "Tomas Rask",
    "role": "Execution",
