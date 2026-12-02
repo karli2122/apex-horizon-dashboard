@@ -72,6 +72,11 @@
     "drawdown_pct": -0.04,
     "equity": 1016.31,
     "time": "2026-12-02T08:05:40.964751+00:00"
+   },
+   {
+    "drawdown_pct": -0.1,
+    "equity": 1015.76,
+    "time": "2026-12-02T15:06:44.270389+00:00"
    }
   ],
   "firm": "Apex Horizon Capital",
@@ -95,6 +100,14 @@
     "symbol": "SXR8.DE",
     "time": "2026-12-01T15:05:03.533802+00:00",
     "to": 695.08
+   },
+   {
+    "action": "STOP TRAIL",
+    "from_": 695.08,
+    "note": "New high 739.58; rule-based 2.5xATR14 trail",
+    "symbol": "SXR8.DE",
+    "time": "2026-12-02T15:06:44.270389+00:00",
+    "to": 701.56
    }
   ],
   "inception": "2026-11-26T07:14:35.530156+00:00",
@@ -112,8 +125,8 @@
    {
     "created": "2026-11-26T07:14:35.530156+00:00",
     "last_check": {
-     "last_closed_4h": 60190.0,
-     "time": "2026-12-02T08:05:40.964751+00:00"
+     "last_closed_4h": 60026.04,
+     "time": "2026-12-02T15:06:44.270389+00:00"
     },
     "max_size_eur": 250,
     "ref_price_at_creation": [
@@ -132,18 +145,18 @@
    {
     "asset_class": "UCITS ETF",
     "cost_eur": 250.01,
-    "dist_to_stop_pct": 5.91,
-    "dist_to_target_pct": 2.6,
+    "dist_to_stop_pct": 5.22,
+    "dist_to_target_pct": 2.32,
     "entry_ccy": "EUR",
     "entry_price": 693.038,
     "entry_time": "2026-11-26T07:14:35.530156+00:00",
     "fees_eur": 1.0,
-    "last_price": 736.1400146484375,
-    "last_price_time": "2026-12-01T17:29:00+01:00",
-    "market_value_eur": 264.5,
+    "last_price": 738.1599731445312,
+    "last_price_time": "2026-12-02T15:51:00+01:00",
+    "market_value_eur": 265.22,
     "name": "iShares Core S&P 500 UCITS ETF (Acc)",
     "notional_eur": 249.01,
-    "open_risk_eur": 15.75,
+    "open_risk_eur": 14.15,
     "price_source": "SXR8.DE via yfinance",
     "qty": 0.3593,
     "rationale": "Dual-momentum rotation: only risk asset with positive 3/6/12m blend in EUR terms; stop 2.5xATR below.",
@@ -153,7 +166,7 @@
     "risk_note": "includes EUR 1 entry + EUR 1 exit fee",
     "side": "long",
     "slippage_bps": 15.0,
-    "stop": 695.08,
+    "stop": 701.56,
     "stop_history": [
      {
       "by": "IC #9 PM (CRO 5% condition)",
@@ -168,29 +181,36 @@
       "old": 688.3,
       "rule": "2.5x ATR14 (15.44) trail below new high 733.68; never loosened",
       "time": "2026-12-01T15:05:03.533802+00:00"
+     },
+     {
+      "by": "IC #13 PM",
+      "new": 701.56,
+      "old": 695.08,
+      "rule": "2.5x ATR14 (15.21) trail below new high 739.58; never loosened",
+      "time": "2026-12-02T15:06:44.270389+00:00"
      }
     ],
     "symbol": "SXR8.DE",
     "target": 755.3,
     "theme": "US equity beta",
-    "unrealized_pnl_eur": 15.49,
+    "unrealized_pnl_eur": 16.21,
     "venue": "Xetra/Tradegate (Trade Republic-type broker, EUR 1/order)"
    },
    {
     "asset_class": "Single stock",
     "cost_eur": 250.0,
-    "dist_to_stop_pct": 6.52,
-    "dist_to_target_pct": 13.62,
+    "dist_to_stop_pct": 5.93,
+    "dist_to_target_pct": 14.26,
     "entry_ccy": "EUR",
     "entry_price": 323.7182,
     "entry_time": "2026-11-26T07:14:35.530156+00:00",
     "fees_eur": 1.0,
-    "last_price": 324.29998779296875,
-    "last_price_time": "2026-12-02T08:40:00+01:00",
-    "market_value_eur": 249.45,
+    "last_price": 322.5,
+    "last_price_time": "2026-12-02T15:42:00+01:00",
+    "market_value_eur": 248.07,
     "name": "Apple Inc. (EUR line, Frankfurt/Tradegate)",
     "notional_eur": 249.0,
-    "open_risk_eur": 16.26,
+    "open_risk_eur": 14.88,
     "price_source": "APC.F via yfinance",
     "qty": 0.7692,
     "rationale": "Relative-strength leader: 0.2% off 52w high, above 50/200d, +29% 12m while S&P is -7% 1m.",
@@ -204,25 +224,25 @@
     "symbol": "APC.F",
     "target": 368.48,
     "theme": "Mega-cap quality momentum",
-    "unrealized_pnl_eur": 0.45,
+    "unrealized_pnl_eur": -0.94,
     "venue": "Tradegate/Frankfurt in EUR (US market closed: holiday spread)"
    },
    {
     "asset_class": "FX",
     "cost_eur": 0.0,
-    "dist_to_stop_pct": 2.6,
-    "dist_to_target_pct": 2.51,
+    "dist_to_stop_pct": 2.65,
+    "dist_to_target_pct": 2.46,
     "entry_ccy": "USD per EUR",
     "entry_price": 1.0969,
     "entry_time": "2026-11-26T07:14:35.530156+00:00",
     "fees_eur": 0.0,
-    "last_price": 1.0866022109985352,
-    "last_price_time": "2026-12-02T08:05:00+00:00",
+    "last_price": 1.086130142211914,
+    "last_price_time": "2026-12-02T15:06:00+00:00",
     "margin_eur": 8.33,
     "market_value_eur": 0.0,
     "name": "EUR/USD CFD (short EUR, long USD)",
     "notional_eur": 250.0,
-    "open_risk_eur": 6.51,
+    "open_risk_eur": 6.62,
     "price_source": "EURUSD=X via yfinance",
     "qty": 250.0,
     "qty_unit": "EUR notional",
@@ -237,7 +257,7 @@
     "symbol": "EURUSD",
     "target": 1.05938,
     "theme": "USD trend",
-    "unrealized_pnl_eur": 2.37,
+    "unrealized_pnl_eur": 2.48,
     "venue": "FX CFD broker (ESMA retail: 30:1 max, used at 1x notional)"
    }
   ],
@@ -325,7 +345,7 @@
   ]
  },
  "meta": {
-  "as_of": "2026-12-02T08:05:40.964751+00:00",
+  "as_of": "2026-12-02T15:06:44.270389+00:00",
   "ceo": "Grok Bot 'Game Developer'",
   "chairman": "Karli",
   "generated_from": "/workspace/apex-horizon",
