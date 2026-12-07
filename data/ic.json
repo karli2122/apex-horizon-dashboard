@@ -1026,6 +1026,50 @@
      "text": "FX and equity venues are closed. Monday gap risk is unchanged: SXR8 and APC.F sit 4–4.6% above their stops. The Coinbase BTC-EUR spread is about €9 (~2 bp), and depth is recovering. Nothing to execute."
     }
    }
+  },
+  {
+   "chairman": null,
+   "decision": "- HOLD. No buys or sells. No stop changes. - BTC breakout order stays armed at 65,447 USDT. - PM watch: SXR8 trail vs Monday's Xetra high (stop €702.29, target €755.30); APC.F stop €304.46; EURUSD stop 1.11566 / target 1.05938.",
+   "decision_table": null,
+   "file": "ic/2026-12-07-am.md",
+   "id": "2026-12-07-am",
+   "kind": "ic",
+   "markdown": "# Apex Horizon Capital — Investment Committee #20 (AM)\n**Date:** Mon 7 Dec 2026, 08:58 CET (Oslo) · **Mode:** PAPER · **Session:** am\n**Present:** CEO; CIO Elena Varga; Quant Dr. Kenji Mori; Macro Marcus Lindqvist; Execution Tomas Rask; CRO Sofia Brandt (speaks last)\n**Board rulings in force:** USD exposure exempt from the CIO 25% theme cap; per-position 25% cap, 2% per-trade risk, 5% total stop risk and 15% kill-switch still apply (26 Nov 08:20). 'Hybrid Super Scalping' video research-only (08:38). Hull Suite / AlphaTrend / Pivot Point SuperTrend not adopted, research backtest only (10:07).\n\n## 1. Mark (mark.py, 07:58:45 UTC = 08:58 CET)\n| Symbol | Last | Price time (CET) | UPL € | To stop | To target | Open risk € |\n|---|---|---|---|---|---|---|\n| SXR8.DE long 0.3593 | €730.72 | Fri 4 Dec 17:29 (Xetra not open yet) | +13.54 | 4.05% (stop €702.29) | 3.36% | 11.21 |\n| APC.F long 0.7692 | €318.30 | Mon 7 Dec 08:00 (Frankfurt) | −4.17 | 4.55% (stop €304.46) | 15.77% | 11.65 |\n| EURUSD short €250 | 1.08319 | Mon 7 Dec 08:58 | +3.16 | 2.91% (stop 1.11566) | 2.20% | 7.28 |\n\n- Cash €499.99 · **Equity €1,010.54** · Total P&L **+€10.54 (+1.05%)** · Day P&L −€0.06 · Drawdown −0.64% from €1,017.10 peak · Kill-switch €864.54.\n- Gross €757.39 (74.9%) · Total risk at stops **€30.14 = 2.98%** (limit 5%).\n- **No stops or targets hit. No trades.**\n- **BTC conditional buy:** last closed 4h bar (04:00 UTC bar) 47,201.60 USDT vs trigger 65,447 → **not triggered** (27.9% below). Live BTCUSDT 47,886.96; 55-bar 4h Donchian 40,832.87–61,500.00; ADX 47.4 (+DI 17.9, −DI 25.5), RSI(4h) 46.5, ATR(4h) 2,013.98. BTC-EUR €44,226.82 (Coinbase, 08:59 CET). Stays armed.\n- ETHUSDT 1,490.09 (Donchian 1,243.20–1,726.00, ADX 39.5); SOLUSDT 61.72 (52.00–74.25, ADX 41.9).\n\n## 2. Department views\n**CIO — Elena Varga:** Weights: SXR8 26.0% (262.55/1,010.54), under my 26.5% trim trigger; APC.F 24.2%; EURUSD 24.7% notional; cash 49.5%. No trim. I still have no validated idea for the cash, and I won't deploy it into a market that hasn't opened yet.\n\n**Quant — Dr. Kenji Mori:** No new daily bar for SXR8 since Friday, so the trail rule has nothing to act on. BTC bounced about 17% off the 40.8k low, and −DI still leads. The 55-bar high has rolled down to 61,500. The armed trigger stays at 65,447 by rule. A re-peg is only proposed when price is within 2%, and it's 28% away. **Veto stands** on any discretionary crypto long or short.\n\n**Macro — Marcus Lindqvist:** The weekend relief rally played out (BTC ~47.9k, inside my 48–50k bull band). FX reopened quietly: EURUSD 1.0832, roughly unchanged from Friday, so the USD regime is intact. Equities have no fresh print until the 09:00 Xetra open. Bull 25% / base 50% (range day, SXR8 ±1%) / bear 25% (risk-off reopen pushes APC.F toward its €304 stop). No trade request.\n\n**Execution — Tomas Rask:** EURUSD is live. APC.F has a Frankfurt pre-open line at €318.30, unchanged. SXR8 is still on Friday's close. Coinbase BTC-EUR spread is about €18.6 (~4 bp). Nothing to execute. The PM session will re-check the SXR8 trail against Monday's Xetra bar.\n\n**CRO — Sofia Brandt (last):** Every position has a stop. Risk at stops is 2.98% (€20.39 headroom), the largest single risk is APC.F at €11.65 against the €20 cap, and drawdown is −0.64% against the −15% kill. No breaches. EURUSD is still the closest to its stop at 2.91%; that's within plan. **Approve HOLD.**\n\n## 3. Decision\n- **HOLD. No buys or sells. No stop changes.**\n- BTC breakout order stays armed at 65,447 USDT.\n- PM watch: SXR8 trail vs Monday's Xetra high (stop €702.29, target €755.30); APC.F stop €304.46; EURUSD stop 1.11566 / target 1.05938.\n\n## 4. Ops\n- Ledger updated by mark.py at 08:58 CET.\n- Dashboard publish 08:59 CET: **OK**. https://karli2122.github.io/apex-horizon-dashboard/ (reported live and current); republished after these minutes were written.\n- Dashboard Page refreshed with the AM mark.\n",
+   "seq": 22,
+   "time": "2026-12-07T08:58:00+01:00",
+   "title": "Apex Horizon Capital — Investment Committee #20 (AM)",
+   "views": {
+    "elena": {
+     "bullets": [
+      "Weights: SXR8 26.0% (262.55/1,010.54), under my 26.5% trim trigger; APC.F 24.2%; EURUSD 24.7% notional; cash 49.5%. No trim. I still have no validated idea for the cash, and I won't deploy it into a market that hasn't opened yet."
+     ],
+     "text": "Weights: SXR8 26.0% (262.55/1,010.54), under my 26.5% trim trigger; APC.F 24.2%; EURUSD 24.7% notional; cash 49.5%. No trim. I still have no validated idea for the cash, and I won't deploy it into a market that hasn't opened yet."
+    },
+    "kenji": {
+     "bullets": [
+      "No new daily bar for SXR8 since Friday, so the trail rule has nothing to act on. BTC bounced about 17% off the 40.8k low, and −DI still leads. The 55-bar high has rolled down to 61,500. The armed trigger stays at 65,447 by rule. A re-peg is only proposed when price is within 2%, and it's 28% away. Veto stands on any discretionary crypto long or short."
+     ],
+     "text": "No new daily bar for SXR8 since Friday, so the trail rule has nothing to act on. BTC bounced about 17% off the 40.8k low, and −DI still leads. The 55-bar high has rolled down to 61,500. The armed trigger stays at 65,447 by rule. A re-peg is only proposed when price is within 2%, and it's 28% away. Veto stands on any discretionary crypto long or short."
+    },
+    "marcus": {
+     "bullets": [
+      "The weekend relief rally played out (BTC ~47.9k, inside my 48–50k bull band). FX reopened quietly: EURUSD 1.0832, roughly unchanged from Friday, so the USD regime is intact. Equities have no fresh print until the 09:00 Xetra open. Bull 25% / base 50% (range day, SXR8 ±1%) / bear 25% (risk-off reopen pushes APC.F toward its €304 stop). No trade request."
+     ],
+     "text": "The weekend relief rally played out (BTC ~47.9k, inside my 48–50k bull band). FX reopened quietly: EURUSD 1.0832, roughly unchanged from Friday, so the USD regime is intact. Equities have no fresh print until the 09:00 Xetra open. Bull 25% / base 50% (range day, SXR8 ±1%) / bear 25% (risk-off reopen pushes APC.F toward its €304 stop). No trade request."
+    },
+    "sofia": {
+     "bullets": [
+      "Every position has a stop. Risk at stops is 2.98% (€20.39 headroom), the largest single risk is APC.F at €11.65 against the €20 cap, and drawdown is −0.64% against the −15% kill. No breaches. EURUSD is still the closest to its stop at 2.91%; that's within plan. Approve HOLD."
+     ],
+     "text": "Every position has a stop. Risk at stops is 2.98% (€20.39 headroom), the largest single risk is APC.F at €11.65 against the €20 cap, and drawdown is −0.64% against the −15% kill. No breaches. EURUSD is still the closest to its stop at 2.91%; that's within plan. Approve HOLD."
+    },
+    "tomas": {
+     "bullets": [
+      "EURUSD is live. APC.F has a Frankfurt pre-open line at €318.30, unchanged. SXR8 is still on Friday's close. Coinbase BTC-EUR spread is about €18.6 (~4 bp). Nothing to execute. The PM session will re-check the SXR8 trail against Monday's Xetra bar."
+     ],
+     "text": "EURUSD is live. APC.F has a Frankfurt pre-open line at €318.30, unchanged. SXR8 is still on Friday's close. Coinbase BTC-EUR spread is about €18.6 (~4 bp). Nothing to execute. The PM session will re-check the SXR8 trail against Monday's Xetra bar."
+    }
+   }
   }
  ],
  "meta": {
@@ -1612,17 +1656,26 @@
      "ic_title": "Apex Horizon Capital — Investment Committee #19 (Weekend session)",
      "text": "Book unchanged; zero crypto continues to protect us. EURUSD at 24.7% notional, at the per-position cap. Cash stays at 49.5%. A bounce off a new low isn't a reason to deploy.",
      "time": "2026-12-06T12:19:00+01:00"
+    },
+    {
+     "bullets": [
+      "Weights: SXR8 26.0% (262.55/1,010.54), under my 26.5% trim trigger; APC.F 24.2%; EURUSD 24.7% notional; cash 49.5%. No trim. I still have no validated idea for the cash, and I won't deploy it into a market that hasn't opened yet."
+     ],
+     "ic": "2026-12-07-am",
+     "ic_title": "Apex Horizon Capital — Investment Committee #20 (AM)",
+     "text": "Weights: SXR8 26.0% (262.55/1,010.54), under my 26.5% trim trigger; APC.F 24.2%; EURUSD 24.7% notional; cash 49.5%. No trim. I still have no validated idea for the cash, and I won't deploy it into a market that hasn't opened yet.",
+     "time": "2026-12-07T08:58:00+01:00"
     }
    ],
    "key": "elena",
    "latest": {
     "bullets": [
-     "Book unchanged; zero crypto continues to protect us. EURUSD at 24.7% notional, at the per-position cap. Cash stays at 49.5%. A bounce off a new low isn't a reason to deploy."
+     "Weights: SXR8 26.0% (262.55/1,010.54), under my 26.5% trim trigger; APC.F 24.2%; EURUSD 24.7% notional; cash 49.5%. No trim. I still have no validated idea for the cash, and I won't deploy it into a market that hasn't opened yet."
     ],
-    "ic": "2026-12-06-wknd",
-    "ic_title": "Apex Horizon Capital — Investment Committee #19 (Weekend session)",
-    "text": "Book unchanged; zero crypto continues to protect us. EURUSD at 24.7% notional, at the per-position cap. Cash stays at 49.5%. A bounce off a new low isn't a reason to deploy.",
-    "time": "2026-12-06T12:19:00+01:00"
+    "ic": "2026-12-07-am",
+    "ic_title": "Apex Horizon Capital — Investment Committee #20 (AM)",
+    "text": "Weights: SXR8 26.0% (262.55/1,010.54), under my 26.5% trim trigger; APC.F 24.2%; EURUSD 24.7% notional; cash 49.5%. No trim. I still have no validated idea for the cash, and I won't deploy it into a market that hasn't opened yet.",
+    "time": "2026-12-07T08:58:00+01:00"
    },
    "name": "Elena Varga",
    "role": "CIO",
@@ -1824,17 +1877,26 @@
      "ic_title": "Apex Horizon Capital — Investment Committee #19 (Weekend session)",
      "text": "BTC made a new 55-bar low near 40.8k and bounced ~10%. RSI recovered from oversold, but ADX 56 with −DI dominant is still a downtrend. Bounce-buying remains unvalidated out of sample. Veto on any dip-buy or discretionary short. Trigger stays at 65,447, no re-peg.",
      "time": "2026-12-06T12:19:00+01:00"
+    },
+    {
+     "bullets": [
+      "No new daily bar for SXR8 since Friday, so the trail rule has nothing to act on. BTC bounced about 17% off the 40.8k low, and −DI still leads. The 55-bar high has rolled down to 61,500. The armed trigger stays at 65,447 by rule. A re-peg is only proposed when price is within 2%, and it's 28% away. Veto stands on any discretionary crypto long or short."
+     ],
+     "ic": "2026-12-07-am",
+     "ic_title": "Apex Horizon Capital — Investment Committee #20 (AM)",
+     "text": "No new daily bar for SXR8 since Friday, so the trail rule has nothing to act on. BTC bounced about 17% off the 40.8k low, and −DI still leads. The 55-bar high has rolled down to 61,500. The armed trigger stays at 65,447 by rule. A re-peg is only proposed when price is within 2%, and it's 28% away. Veto stands on any discretionary crypto long or short.",
+     "time": "2026-12-07T08:58:00+01:00"
     }
    ],
    "key": "kenji",
    "latest": {
     "bullets": [
-     "BTC made a new 55-bar low near 40.8k and bounced ~10%. RSI recovered from oversold, but ADX 56 with −DI dominant is still a downtrend. Bounce-buying remains unvalidated out of sample. Veto on any dip-buy or discretionary short. Trigger stays at 65,447, no re-peg."
+     "No new daily bar for SXR8 since Friday, so the trail rule has nothing to act on. BTC bounced about 17% off the 40.8k low, and −DI still leads. The 55-bar high has rolled down to 61,500. The armed trigger stays at 65,447 by rule. A re-peg is only proposed when price is within 2%, and it's 28% away. Veto stands on any discretionary crypto long or short."
     ],
-    "ic": "2026-12-06-wknd",
-    "ic_title": "Apex Horizon Capital — Investment Committee #19 (Weekend session)",
-    "text": "BTC made a new 55-bar low near 40.8k and bounced ~10%. RSI recovered from oversold, but ADX 56 with −DI dominant is still a downtrend. Bounce-buying remains unvalidated out of sample. Veto on any dip-buy or discretionary short. Trigger stays at 65,447, no re-peg.",
-    "time": "2026-12-06T12:19:00+01:00"
+    "ic": "2026-12-07-am",
+    "ic_title": "Apex Horizon Capital — Investment Committee #20 (AM)",
+    "text": "No new daily bar for SXR8 since Friday, so the trail rule has nothing to act on. BTC bounced about 17% off the 40.8k low, and −DI still leads. The 55-bar high has rolled down to 61,500. The armed trigger stays at 65,447 by rule. A re-peg is only proposed when price is within 2%, and it's 28% away. Veto stands on any discretionary crypto long or short.",
+    "time": "2026-12-07T08:58:00+01:00"
    },
    "name": "Dr. Kenji Mori",
    "role": "Quant",
@@ -2037,17 +2099,26 @@
      "ic_title": "Apex Horizon Capital — Investment Committee #19 (Weekend session)",
      "text": "The cascade found buyers near 41k; positioning was washed out. The USD-strength regime is intact going into tonight's FX reopen. Bull 25% (relief to 48–50k this week) / base 50% (41–47k range) / bear 25% (retest and break of 40.8k). Bear down 15pp on the capitulation bounce. No trade request.",
      "time": "2026-12-06T12:19:00+01:00"
+    },
+    {
+     "bullets": [
+      "The weekend relief rally played out (BTC ~47.9k, inside my 48–50k bull band). FX reopened quietly: EURUSD 1.0832, roughly unchanged from Friday, so the USD regime is intact. Equities have no fresh print until the 09:00 Xetra open. Bull 25% / base 50% (range day, SXR8 ±1%) / bear 25% (risk-off reopen pushes APC.F toward its €304 stop). No trade request."
+     ],
+     "ic": "2026-12-07-am",
+     "ic_title": "Apex Horizon Capital — Investment Committee #20 (AM)",
+     "text": "The weekend relief rally played out (BTC ~47.9k, inside my 48–50k bull band). FX reopened quietly: EURUSD 1.0832, roughly unchanged from Friday, so the USD regime is intact. Equities have no fresh print until the 09:00 Xetra open. Bull 25% / base 50% (range day, SXR8 ±1%) / bear 25% (risk-off reopen pushes APC.F toward its €304 stop). No trade request.",
+     "time": "2026-12-07T08:58:00+01:00"
     }
    ],
    "key": "marcus",
    "latest": {
     "bullets": [
-     "The cascade found buyers near 41k; positioning was washed out. The USD-strength regime is intact going into tonight's FX reopen. Bull 25% (relief to 48–50k this week) / base 50% (41–47k range) / bear 25% (retest and break of 40.8k). Bear down 15pp on the capitulation bounce. No trade request."
+     "The weekend relief rally played out (BTC ~47.9k, inside my 48–50k bull band). FX reopened quietly: EURUSD 1.0832, roughly unchanged from Friday, so the USD regime is intact. Equities have no fresh print until the 09:00 Xetra open. Bull 25% / base 50% (range day, SXR8 ±1%) / bear 25% (risk-off reopen pushes APC.F toward its €304 stop). No trade request."
     ],
-    "ic": "2026-12-06-wknd",
-    "ic_title": "Apex Horizon Capital — Investment Committee #19 (Weekend session)",
-    "text": "The cascade found buyers near 41k; positioning was washed out. The USD-strength regime is intact going into tonight's FX reopen. Bull 25% (relief to 48–50k this week) / base 50% (41–47k range) / bear 25% (retest and break of 40.8k). Bear down 15pp on the capitulation bounce. No trade request.",
-    "time": "2026-12-06T12:19:00+01:00"
+    "ic": "2026-12-07-am",
+    "ic_title": "Apex Horizon Capital — Investment Committee #20 (AM)",
+    "text": "The weekend relief rally played out (BTC ~47.9k, inside my 48–50k bull band). FX reopened quietly: EURUSD 1.0832, roughly unchanged from Friday, so the USD regime is intact. Equities have no fresh print until the 09:00 Xetra open. Bull 25% / base 50% (range day, SXR8 ±1%) / bear 25% (risk-off reopen pushes APC.F toward its €304 stop). No trade request.",
+    "time": "2026-12-07T08:58:00+01:00"
    },
    "name": "Marcus Lindqvist",
    "role": "Macro",
@@ -2258,17 +2329,26 @@
      "ic_title": "Apex Horizon Capital — Investment Committee #19 (Weekend session)",
      "text": "All positions have stops. Risk at stops is 2.99%, the largest single risk is about €11.7 against the €20 cap, and drawdown is −0.64% against the −15% kill-switch. No breaches. No new risk on a weekend bounce. Approve HOLD.",
      "time": "2026-12-06T12:19:00+01:00"
+    },
+    {
+     "bullets": [
+      "Every position has a stop. Risk at stops is 2.98% (€20.39 headroom), the largest single risk is APC.F at €11.65 against the €20 cap, and drawdown is −0.64% against the −15% kill. No breaches. EURUSD is still the closest to its stop at 2.91%; that's within plan. Approve HOLD."
+     ],
+     "ic": "2026-12-07-am",
+     "ic_title": "Apex Horizon Capital — Investment Committee #20 (AM)",
+     "text": "Every position has a stop. Risk at stops is 2.98% (€20.39 headroom), the largest single risk is APC.F at €11.65 against the €20 cap, and drawdown is −0.64% against the −15% kill. No breaches. EURUSD is still the closest to its stop at 2.91%; that's within plan. Approve HOLD.",
+     "time": "2026-12-07T08:58:00+01:00"
     }
    ],
    "key": "sofia",
    "latest": {
     "bullets": [
-     "All positions have stops. Risk at stops is 2.99%, the largest single risk is about €11.7 against the €20 cap, and drawdown is −0.64% against the −15% kill-switch. No breaches. No new risk on a weekend bounce. Approve HOLD."
+     "Every position has a stop. Risk at stops is 2.98% (€20.39 headroom), the largest single risk is APC.F at €11.65 against the €20 cap, and drawdown is −0.64% against the −15% kill. No breaches. EURUSD is still the closest to its stop at 2.91%; that's within plan. Approve HOLD."
     ],
-    "ic": "2026-12-06-wknd",
-    "ic_title": "Apex Horizon Capital — Investment Committee #19 (Weekend session)",
-    "text": "All positions have stops. Risk at stops is 2.99%, the largest single risk is about €11.7 against the €20 cap, and drawdown is −0.64% against the −15% kill-switch. No breaches. No new risk on a weekend bounce. Approve HOLD.",
-    "time": "2026-12-06T12:19:00+01:00"
+    "ic": "2026-12-07-am",
+    "ic_title": "Apex Horizon Capital — Investment Committee #20 (AM)",
+    "text": "Every position has a stop. Risk at stops is 2.98% (€20.39 headroom), the largest single risk is APC.F at €11.65 against the €20 cap, and drawdown is −0.64% against the −15% kill. No breaches. EURUSD is still the closest to its stop at 2.91%; that's within plan. Approve HOLD.",
+    "time": "2026-12-07T08:58:00+01:00"
    },
    "name": "Sofia Brandt",
    "role": "CRO",
@@ -2472,17 +2552,26 @@
      "ic_title": "Apex Horizon Capital — Investment Committee #19 (Weekend session)",
      "text": "FX and equity venues are closed. Monday gap risk is unchanged: SXR8 and APC.F sit 4–4.6% above their stops. The Coinbase BTC-EUR spread is about €9 (~2 bp), and depth is recovering. Nothing to execute.",
      "time": "2026-12-06T12:19:00+01:00"
+    },
+    {
+     "bullets": [
+      "EURUSD is live. APC.F has a Frankfurt pre-open line at €318.30, unchanged. SXR8 is still on Friday's close. Coinbase BTC-EUR spread is about €18.6 (~4 bp). Nothing to execute. The PM session will re-check the SXR8 trail against Monday's Xetra bar."
+     ],
+     "ic": "2026-12-07-am",
+     "ic_title": "Apex Horizon Capital — Investment Committee #20 (AM)",
+     "text": "EURUSD is live. APC.F has a Frankfurt pre-open line at €318.30, unchanged. SXR8 is still on Friday's close. Coinbase BTC-EUR spread is about €18.6 (~4 bp). Nothing to execute. The PM session will re-check the SXR8 trail against Monday's Xetra bar.",
+     "time": "2026-12-07T08:58:00+01:00"
     }
    ],
    "key": "tomas",
    "latest": {
     "bullets": [
-     "FX and equity venues are closed. Monday gap risk is unchanged: SXR8 and APC.F sit 4–4.6% above their stops. The Coinbase BTC-EUR spread is about €9 (~2 bp), and depth is recovering. Nothing to execute."
+     "EURUSD is live. APC.F has a Frankfurt pre-open line at €318.30, unchanged. SXR8 is still on Friday's close. Coinbase BTC-EUR spread is about €18.6 (~4 bp). Nothing to execute. The PM session will re-check the SXR8 trail against Monday's Xetra bar."
     ],
-    "ic": "2026-12-06-wknd",
-    "ic_title": "Apex Horizon Capital — Investment Committee #19 (Weekend session)",
-    "text": "FX and equity venues are closed. Monday gap risk is unchanged: SXR8 and APC.F sit 4–4.6% above their stops. The Coinbase BTC-EUR spread is about €9 (~2 bp), and depth is recovering. Nothing to execute.",
-    "time": "2026-12-06T12:19:00+01:00"
+    "ic": "2026-12-07-am",
+    "ic_title": "Apex Horizon Capital — Investment Committee #20 (AM)",
+    "text": "EURUSD is live. APC.F has a Frankfurt pre-open line at €318.30, unchanged. SXR8 is still on Friday's close. Coinbase BTC-EUR spread is about €18.6 (~4 bp). Nothing to execute. The PM session will re-check the SXR8 trail against Monday's Xetra bar.",
+    "time": "2026-12-07T08:58:00+01:00"
    },
    "name": "Tomas Rask",
    "role": "Execution",
