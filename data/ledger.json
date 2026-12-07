@@ -107,6 +107,11 @@
     "drawdown_pct": -0.64,
     "equity": 1010.6,
     "time": "2026-12-06T11:19:46.492208+00:00"
+   },
+   {
+    "drawdown_pct": -0.64,
+    "equity": 1010.54,
+    "time": "2026-12-07T07:58:45.791139+00:00"
    }
   ],
   "firm": "Apex Horizon Capital",
@@ -155,8 +160,8 @@
    {
     "created": "2026-11-26T07:14:35.530156+00:00",
     "last_check": {
-     "last_closed_4h": 44012.56,
-     "time": "2026-12-06T11:19:46.492208+00:00"
+     "last_closed_4h": 47201.6,
+     "time": "2026-12-07T07:58:45.791139+00:00"
     },
     "max_size_eur": 250,
     "ref_price_at_creation": [
@@ -243,7 +248,7 @@
     "entry_time": "2026-11-26T07:14:35.530156+00:00",
     "fees_eur": 1.0,
     "last_price": 318.29998779296875,
-    "last_price_time": "2026-12-04T21:14:00+01:00",
+    "last_price_time": "2026-12-07T08:00:00+01:00",
     "market_value_eur": 244.84,
     "name": "Apple Inc. (EUR line, Frankfurt/Tradegate)",
     "notional_eur": 249.0,
@@ -267,19 +272,19 @@
    {
     "asset_class": "FX",
     "cost_eur": 0.0,
-    "dist_to_stop_pct": 2.93,
-    "dist_to_target_pct": 2.18,
+    "dist_to_stop_pct": 2.91,
+    "dist_to_target_pct": 2.2,
     "entry_ccy": "USD per EUR",
     "entry_price": 1.0969,
     "entry_time": "2026-11-26T07:14:35.530156+00:00",
     "fees_eur": 0.0,
-    "last_price": 1.0829542875289917,
-    "last_price_time": "2026-12-04T22:29:00+00:00",
+    "last_price": 1.0831888914108276,
+    "last_price_time": "2026-12-07T07:58:00+00:00",
     "margin_eur": 8.33,
     "market_value_eur": 0.0,
     "name": "EUR/USD CFD (short EUR, long USD)",
     "notional_eur": 250.0,
-    "open_risk_eur": 7.33,
+    "open_risk_eur": 7.28,
     "price_source": "EURUSD=X via yfinance",
     "qty": 250.0,
     "qty_unit": "EUR notional",
@@ -294,7 +299,7 @@
     "symbol": "EURUSD",
     "target": 1.05938,
     "theme": "USD trend",
-    "unrealized_pnl_eur": 3.22,
+    "unrealized_pnl_eur": 3.16,
     "venue": "FX CFD broker (ESMA retail: 30:1 max, used at 1x notional)"
    }
   ],
@@ -382,7 +387,7 @@
   ]
  },
  "meta": {
-  "as_of": "2026-12-06T11:19:46.492208+00:00",
+  "as_of": "2026-12-07T07:58:45.791139+00:00",
   "ceo": "Grok Bot 'Game Developer'",
   "chairman": "Karli",
   "generated_from": "/workspace/apex-horizon",
