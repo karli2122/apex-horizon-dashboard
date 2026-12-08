@@ -1114,10 +1114,54 @@
      "text": "All three lines are live. Xetra and Tradegate spreads are normal, and the Coinbase BTC-EUR spread is about €20 (~5 bp). If SXR8 hits its stop, the fill would cost about €1 in fees plus ~15 bp slippage, which is already in the risk number. Nothing to execute."
     }
    }
+  },
+  {
+   "chairman": null,
+   "decision": "- HOLD. No buys or sells. No stop changes. - BTC breakout order stays armed at 65,447 USDT. - Next watch: SXR8 stop €702.29 / target €755.30; APC.F stop €304.46 / target €368.48; EURUSD stop 1.11566 / target 1.05938.",
+   "decision_table": null,
+   "file": "ic/2026-12-08-am.md",
+   "id": "2026-12-08-am",
+   "kind": "ic",
+   "markdown": "# Apex Horizon Capital — Investment Committee #22 (AM)\n**Date:** Tue 8 Dec 2026, 09:05 CET (Oslo) · **Mode:** PAPER · **Session:** am\n**Present:** CEO; CIO Elena Varga; Quant Dr. Kenji Mori; Macro Marcus Lindqvist; Execution Tomas Rask; CRO Sofia Brandt (speaks last)\n**Board rulings in force:** USD exposure exempt from the CIO 25% theme cap; per-position 25% cap, 2% per-trade risk, 5% total stop risk and 15% kill-switch still apply (26 Nov 08:20). 'Hybrid Super Scalping' video research-only (08:38). Hull Suite / AlphaTrend / Pivot Point SuperTrend not adopted, research backtest only (10:07).\n\n## 1. Mark (mark.py, 08:05:24 UTC = 09:05 CET)\n| Symbol | Last | Price time (CET) | UPL € | To stop | To target | Open risk € |\n|---|---|---|---|---|---|---|\n| SXR8.DE long 0.3593 | €717.52 | Mon 7 Dec 17:29 (Xetra close; no Tuesday print yet) | +8.80 | 2.17% (stop €702.29) | 5.27% | 6.47 |\n| APC.F long 0.7692 | €320.10 | Tue 8 Dec 08:24 (Frankfurt) | −2.78 | 5.14% (stop €304.46) | 15.11% | 13.03 |\n| EURUSD short €250 | 1.08637 | Tue 8 Dec 09:05 | +2.42 | 2.63% (stop 1.11566) | 2.48% | 6.56 |\n\n- Cash €499.99 · **Equity €1,006.43** · Total P&L **+€6.43 (+0.64%)** · Day P&L −€4.11 · Drawdown −1.05% from €1,017.10 peak · Kill-switch €864.54.\n- Gross €754.02 (74.9%) · Total risk at stops **€26.06 = 2.59%** (limit 5%).\n- **No stops or targets hit. No trades.**\n- SXR8 closed Monday at €717.52, a lower high than 739.66, so the trail rule doesn't move the stop.\n- **BTC conditional buy:** last closed 4h bar 47,614.38 USDT vs trigger 65,447 → **not triggered** (27.2% below). Live BTCUSDT 47,584.01; 55-bar 4h Donchian 40,832.87–61,500.00; ADX 37.4 (+DI 15.7, −DI 25.9), RSI(4h) 46.1, ATR(4h) 1,592.07. BTC-EUR €43,813.31 (Coinbase, 09:05 CET). Stays armed.\n- ETHUSDT 1,442.24 (Donchian 1,243.20–1,726.00, ADX 32.4); SOLUSDT 59.52 (52.00–74.25, ADX 37.9, −DI 30.1).\n\n## 2. Department views\n**CIO — Elena Varga:** Weights: SXR8 25.6% (257.80/1,006.43); APC.F 24.5%; EURUSD 24.8% notional; cash 49.7%. Nothing is near my 26.5% trim trigger. Monday's S&P weakness cost us about €4. I still won't put cash to work without a validated signal.\n\n**Quant — Dr. Kenji Mori:** SXR8 has made two lower highs in a row, and that's how a trend starts to fade, but the stop is rule-based and I won't tighten it by hand. In crypto, −DI still leads on all three coins and ADX is rolling over, which means the trend is fading, not reversing. The trigger is 27% away. **Veto stands** on any discretionary crypto trade.\n\n**Macro — Marcus Lindqvist:** EURUSD is flat at 1.0864 overnight, so the USD regime holds. US futures matter for the SXR8 stop today, since we're 2.2% above it after a soft Monday. Bull 25% (dip bought, SXR8 back to 725+) / base 45% (715–725 chop) / bear 30% (SXR8 breaks €702 this week). No trade request.\n\n**Execution — Tomas Rask:** APC.F and EURUSD have live quotes. SXR8 is still on Monday's Xetra close at 09:05 because the yfinance feed lags the open. The Coinbase BTC-EUR spread is about €5 (~1 bp). If SXR8 stops out, the cost is €1 plus ~15 bp, already inside the risk figure. Nothing to execute.\n\n**CRO — Sofia Brandt (last):** Every position has a stop. Risk at stops is 2.59% (€24.26 headroom), the largest single risk is APC.F at €13.03 against the €20 cap, and drawdown is −1.05% against the −15% kill. No breaches. SXR8 is now the closest to its stop at 2.17%. That's within plan, and it's the first thing we check in the PM session. **Approve HOLD.**\n\n## 3. Decision\n- **HOLD. No buys or sells. No stop changes.**\n- BTC breakout order stays armed at 65,447 USDT.\n- Next watch: SXR8 stop €702.29 / target €755.30; APC.F stop €304.46 / target €368.48; EURUSD stop 1.11566 / target 1.05938.\n\n## 4. Ops\n- Ledger updated by mark.py at 09:05 CET.\n",
+   "seq": 24,
+   "time": "2026-12-08T09:05:00+01:00",
+   "title": "Apex Horizon Capital — Investment Committee #22 (AM)",
+   "views": {
+    "elena": {
+     "bullets": [
+      "Weights: SXR8 25.6% (257.80/1,006.43); APC.F 24.5%; EURUSD 24.8% notional; cash 49.7%. Nothing is near my 26.5% trim trigger. Monday's S&P weakness cost us about €4. I still won't put cash to work without a validated signal."
+     ],
+     "text": "Weights: SXR8 25.6% (257.80/1,006.43); APC.F 24.5%; EURUSD 24.8% notional; cash 49.7%. Nothing is near my 26.5% trim trigger. Monday's S&P weakness cost us about €4. I still won't put cash to work without a validated signal."
+    },
+    "kenji": {
+     "bullets": [
+      "SXR8 has made two lower highs in a row, and that's how a trend starts to fade, but the stop is rule-based and I won't tighten it by hand. In crypto, −DI still leads on all three coins and ADX is rolling over, which means the trend is fading, not reversing. The trigger is 27% away. Veto stands on any discretionary crypto trade."
+     ],
+     "text": "SXR8 has made two lower highs in a row, and that's how a trend starts to fade, but the stop is rule-based and I won't tighten it by hand. In crypto, −DI still leads on all three coins and ADX is rolling over, which means the trend is fading, not reversing. The trigger is 27% away. Veto stands on any discretionary crypto trade."
+    },
+    "marcus": {
+     "bullets": [
+      "EURUSD is flat at 1.0864 overnight, so the USD regime holds. US futures matter for the SXR8 stop today, since we're 2.2% above it after a soft Monday. Bull 25% (dip bought, SXR8 back to 725+) / base 45% (715–725 chop) / bear 30% (SXR8 breaks €702 this week). No trade request."
+     ],
+     "text": "EURUSD is flat at 1.0864 overnight, so the USD regime holds. US futures matter for the SXR8 stop today, since we're 2.2% above it after a soft Monday. Bull 25% (dip bought, SXR8 back to 725+) / base 45% (715–725 chop) / bear 30% (SXR8 breaks €702 this week). No trade request."
+    },
+    "sofia": {
+     "bullets": [
+      "Every position has a stop. Risk at stops is 2.59% (€24.26 headroom), the largest single risk is APC.F at €13.03 against the €20 cap, and drawdown is −1.05% against the −15% kill. No breaches. SXR8 is now the closest to its stop at 2.17%. That's within plan, and it's the first thing we check in the PM session. Approve HOLD."
+     ],
+     "text": "Every position has a stop. Risk at stops is 2.59% (€24.26 headroom), the largest single risk is APC.F at €13.03 against the €20 cap, and drawdown is −1.05% against the −15% kill. No breaches. SXR8 is now the closest to its stop at 2.17%. That's within plan, and it's the first thing we check in the PM session. Approve HOLD."
+    },
+    "tomas": {
+     "bullets": [
+      "APC.F and EURUSD have live quotes. SXR8 is still on Monday's Xetra close at 09:05 because the yfinance feed lags the open. The Coinbase BTC-EUR spread is about €5 (~1 bp). If SXR8 stops out, the cost is €1 plus ~15 bp, already inside the risk figure. Nothing to execute."
+     ],
+     "text": "APC.F and EURUSD have live quotes. SXR8 is still on Monday's Xetra close at 09:05 because the yfinance feed lags the open. The Coinbase BTC-EUR spread is about €5 (~1 bp). If SXR8 stops out, the cost is €1 plus ~15 bp, already inside the risk figure. Nothing to execute."
+    }
+   }
   }
  ],
  "meta": {
-  "as_of": "2026-12-07T15:03:38.204018+00:00",
+  "as_of": "2026-12-08T08:05:24.521331+00:00",
   "ceo": "Grok Bot 'Game Developer'",
   "chairman": "Karli",
   "generated_from": "/workspace/apex-horizon",
@@ -1718,17 +1762,26 @@
      "ic_title": "Apex Horizon Capital — Investment Committee #21 (PM)",
      "text": "Weights: SXR8 25.6% (259.06/1,010.54), back under my 26.5% trim trigger; APC.F 24.6%; EURUSD 24.7% notional; cash 49.5%. Apple's +1.7% today offset the S&P give-back, so the book is flat on the day. I'm keeping cash idle until something passes Kenji's out-of-sample test.",
      "time": "2026-12-07T16:04:00+01:00"
+    },
+    {
+     "bullets": [
+      "Weights: SXR8 25.6% (257.80/1,006.43); APC.F 24.5%; EURUSD 24.8% notional; cash 49.7%. Nothing is near my 26.5% trim trigger. Monday's S&P weakness cost us about €4. I still won't put cash to work without a validated signal."
+     ],
+     "ic": "2026-12-08-am",
+     "ic_title": "Apex Horizon Capital — Investment Committee #22 (AM)",
+     "text": "Weights: SXR8 25.6% (257.80/1,006.43); APC.F 24.5%; EURUSD 24.8% notional; cash 49.7%. Nothing is near my 26.5% trim trigger. Monday's S&P weakness cost us about €4. I still won't put cash to work without a validated signal.",
+     "time": "2026-12-08T09:05:00+01:00"
     }
    ],
    "key": "elena",
    "latest": {
     "bullets": [
-     "Weights: SXR8 25.6% (259.06/1,010.54), back under my 26.5% trim trigger; APC.F 24.6%; EURUSD 24.7% notional; cash 49.5%. Apple's +1.7% today offset the S&P give-back, so the book is flat on the day. I'm keeping cash idle until something passes Kenji's out-of-sample test."
+     "Weights: SXR8 25.6% (257.80/1,006.43); APC.F 24.5%; EURUSD 24.8% notional; cash 49.7%. Nothing is near my 26.5% trim trigger. Monday's S&P weakness cost us about €4. I still won't put cash to work without a validated signal."
     ],
-    "ic": "2026-12-07-pm",
-    "ic_title": "Apex Horizon Capital — Investment Committee #21 (PM)",
-    "text": "Weights: SXR8 25.6% (259.06/1,010.54), back under my 26.5% trim trigger; APC.F 24.6%; EURUSD 24.7% notional; cash 49.5%. Apple's +1.7% today offset the S&P give-back, so the book is flat on the day. I'm keeping cash idle until something passes Kenji's out-of-sample test.",
-    "time": "2026-12-07T16:04:00+01:00"
+    "ic": "2026-12-08-am",
+    "ic_title": "Apex Horizon Capital — Investment Committee #22 (AM)",
+    "text": "Weights: SXR8 25.6% (257.80/1,006.43); APC.F 24.5%; EURUSD 24.8% notional; cash 49.7%. Nothing is near my 26.5% trim trigger. Monday's S&P weakness cost us about €4. I still won't put cash to work without a validated signal.",
+    "time": "2026-12-08T09:05:00+01:00"
    },
    "name": "Elena Varga",
    "role": "CIO",
@@ -1948,17 +2001,26 @@
      "ic_title": "Apex Horizon Capital — Investment Committee #21 (PM)",
      "text": "SXR8 made a lower high (727.88 vs 739.66), so the trail stays at €702.29. It's now 2.7% away, and I won't tighten it by discretion, since that rule was never validated. In crypto, −DI still leads on BTC, ETH and SOL, and the breakout trigger is 27% away. Veto stands on any discretionary crypto trade.",
      "time": "2026-12-07T16:04:00+01:00"
+    },
+    {
+     "bullets": [
+      "SXR8 has made two lower highs in a row, and that's how a trend starts to fade, but the stop is rule-based and I won't tighten it by hand. In crypto, −DI still leads on all three coins and ADX is rolling over, which means the trend is fading, not reversing. The trigger is 27% away. Veto stands on any discretionary crypto trade."
+     ],
+     "ic": "2026-12-08-am",
+     "ic_title": "Apex Horizon Capital — Investment Committee #22 (AM)",
+     "text": "SXR8 has made two lower highs in a row, and that's how a trend starts to fade, but the stop is rule-based and I won't tighten it by hand. In crypto, −DI still leads on all three coins and ADX is rolling over, which means the trend is fading, not reversing. The trigger is 27% away. Veto stands on any discretionary crypto trade.",
+     "time": "2026-12-08T09:05:00+01:00"
     }
    ],
    "key": "kenji",
    "latest": {
     "bullets": [
-     "SXR8 made a lower high (727.88 vs 739.66), so the trail stays at €702.29. It's now 2.7% away, and I won't tighten it by discretion, since that rule was never validated. In crypto, −DI still leads on BTC, ETH and SOL, and the breakout trigger is 27% away. Veto stands on any discretionary crypto trade."
+     "SXR8 has made two lower highs in a row, and that's how a trend starts to fade, but the stop is rule-based and I won't tighten it by hand. In crypto, −DI still leads on all three coins and ADX is rolling over, which means the trend is fading, not reversing. The trigger is 27% away. Veto stands on any discretionary crypto trade."
     ],
-    "ic": "2026-12-07-pm",
-    "ic_title": "Apex Horizon Capital — Investment Committee #21 (PM)",
-    "text": "SXR8 made a lower high (727.88 vs 739.66), so the trail stays at €702.29. It's now 2.7% away, and I won't tighten it by discretion, since that rule was never validated. In crypto, −DI still leads on BTC, ETH and SOL, and the breakout trigger is 27% away. Veto stands on any discretionary crypto trade.",
-    "time": "2026-12-07T16:04:00+01:00"
+    "ic": "2026-12-08-am",
+    "ic_title": "Apex Horizon Capital — Investment Committee #22 (AM)",
+    "text": "SXR8 has made two lower highs in a row, and that's how a trend starts to fade, but the stop is rule-based and I won't tighten it by hand. In crypto, −DI still leads on all three coins and ADX is rolling over, which means the trend is fading, not reversing. The trigger is 27% away. Veto stands on any discretionary crypto trade.",
+    "time": "2026-12-08T09:05:00+01:00"
    },
    "name": "Dr. Kenji Mori",
    "role": "Quant",
@@ -2179,17 +2241,26 @@
      "ic_title": "Apex Horizon Capital — Investment Committee #21 (PM)",
      "text": "US equities are soft at the open and the S&P has given back about 1.3% from Friday. EURUSD drifted up to 1.0864, but the USD regime is still intact below the 50d/200d. Bull 25% (dip bought, SXR8 back to 730) / base 45% (chop in the 715–730 range) / bear 30% (SXR8 tests its €702 stop this week). No trade request.",
      "time": "2026-12-07T16:04:00+01:00"
+    },
+    {
+     "bullets": [
+      "EURUSD is flat at 1.0864 overnight, so the USD regime holds. US futures matter for the SXR8 stop today, since we're 2.2% above it after a soft Monday. Bull 25% (dip bought, SXR8 back to 725+) / base 45% (715–725 chop) / bear 30% (SXR8 breaks €702 this week). No trade request."
+     ],
+     "ic": "2026-12-08-am",
+     "ic_title": "Apex Horizon Capital — Investment Committee #22 (AM)",
+     "text": "EURUSD is flat at 1.0864 overnight, so the USD regime holds. US futures matter for the SXR8 stop today, since we're 2.2% above it after a soft Monday. Bull 25% (dip bought, SXR8 back to 725+) / base 45% (715–725 chop) / bear 30% (SXR8 breaks €702 this week). No trade request.",
+     "time": "2026-12-08T09:05:00+01:00"
     }
    ],
    "key": "marcus",
    "latest": {
     "bullets": [
-     "US equities are soft at the open and the S&P has given back about 1.3% from Friday. EURUSD drifted up to 1.0864, but the USD regime is still intact below the 50d/200d. Bull 25% (dip bought, SXR8 back to 730) / base 45% (chop in the 715–730 range) / bear 30% (SXR8 tests its €702 stop this week). No trade request."
+     "EURUSD is flat at 1.0864 overnight, so the USD regime holds. US futures matter for the SXR8 stop today, since we're 2.2% above it after a soft Monday. Bull 25% (dip bought, SXR8 back to 725+) / base 45% (715–725 chop) / bear 30% (SXR8 breaks €702 this week). No trade request."
     ],
-    "ic": "2026-12-07-pm",
-    "ic_title": "Apex Horizon Capital — Investment Committee #21 (PM)",
-    "text": "US equities are soft at the open and the S&P has given back about 1.3% from Friday. EURUSD drifted up to 1.0864, but the USD regime is still intact below the 50d/200d. Bull 25% (dip bought, SXR8 back to 730) / base 45% (chop in the 715–730 range) / bear 30% (SXR8 tests its €702 stop this week). No trade request.",
-    "time": "2026-12-07T16:04:00+01:00"
+    "ic": "2026-12-08-am",
+    "ic_title": "Apex Horizon Capital — Investment Committee #22 (AM)",
+    "text": "EURUSD is flat at 1.0864 overnight, so the USD regime holds. US futures matter for the SXR8 stop today, since we're 2.2% above it after a soft Monday. Bull 25% (dip bought, SXR8 back to 725+) / base 45% (715–725 chop) / bear 30% (SXR8 breaks €702 this week). No trade request.",
+    "time": "2026-12-08T09:05:00+01:00"
    },
    "name": "Marcus Lindqvist",
    "role": "Macro",
@@ -2418,17 +2489,26 @@
      "ic_title": "Apex Horizon Capital — Investment Committee #21 (PM)",
      "text": "Every position has a stop. Risk at stops is 2.99% (€20.36 headroom), the largest single risk is APC.F at €15.88 against the €20 cap, and drawdown is −0.64% against the −15% kill. No breaches. SXR8 is now the closest to its stop (2.67%), with EURUSD close behind (2.63%). Both are within plan, and I'm noting them for the next session. Approve HOLD.",
      "time": "2026-12-07T16:04:00+01:00"
+    },
+    {
+     "bullets": [
+      "Every position has a stop. Risk at stops is 2.59% (€24.26 headroom), the largest single risk is APC.F at €13.03 against the €20 cap, and drawdown is −1.05% against the −15% kill. No breaches. SXR8 is now the closest to its stop at 2.17%. That's within plan, and it's the first thing we check in the PM session. Approve HOLD."
+     ],
+     "ic": "2026-12-08-am",
+     "ic_title": "Apex Horizon Capital — Investment Committee #22 (AM)",
+     "text": "Every position has a stop. Risk at stops is 2.59% (€24.26 headroom), the largest single risk is APC.F at €13.03 against the €20 cap, and drawdown is −1.05% against the −15% kill. No breaches. SXR8 is now the closest to its stop at 2.17%. That's within plan, and it's the first thing we check in the PM session. Approve HOLD.",
+     "time": "2026-12-08T09:05:00+01:00"
     }
    ],
    "key": "sofia",
    "latest": {
     "bullets": [
-     "Every position has a stop. Risk at stops is 2.99% (€20.36 headroom), the largest single risk is APC.F at €15.88 against the €20 cap, and drawdown is −0.64% against the −15% kill. No breaches. SXR8 is now the closest to its stop (2.67%), with EURUSD close behind (2.63%). Both are within plan, and I'm noting them for the next session. Approve HOLD."
+     "Every position has a stop. Risk at stops is 2.59% (€24.26 headroom), the largest single risk is APC.F at €13.03 against the €20 cap, and drawdown is −1.05% against the −15% kill. No breaches. SXR8 is now the closest to its stop at 2.17%. That's within plan, and it's the first thing we check in the PM session. Approve HOLD."
     ],
-    "ic": "2026-12-07-pm",
-    "ic_title": "Apex Horizon Capital — Investment Committee #21 (PM)",
-    "text": "Every position has a stop. Risk at stops is 2.99% (€20.36 headroom), the largest single risk is APC.F at €15.88 against the €20 cap, and drawdown is −0.64% against the −15% kill. No breaches. SXR8 is now the closest to its stop (2.67%), with EURUSD close behind (2.63%). Both are within plan, and I'm noting them for the next session. Approve HOLD.",
-    "time": "2026-12-07T16:04:00+01:00"
+    "ic": "2026-12-08-am",
+    "ic_title": "Apex Horizon Capital — Investment Committee #22 (AM)",
+    "text": "Every position has a stop. Risk at stops is 2.59% (€24.26 headroom), the largest single risk is APC.F at €13.03 against the €20 cap, and drawdown is −1.05% against the −15% kill. No breaches. SXR8 is now the closest to its stop at 2.17%. That's within plan, and it's the first thing we check in the PM session. Approve HOLD.",
+    "time": "2026-12-08T09:05:00+01:00"
    },
    "name": "Sofia Brandt",
    "role": "CRO",
@@ -2650,17 +2730,26 @@
      "ic_title": "Apex Horizon Capital — Investment Committee #21 (PM)",
      "text": "All three lines are live. Xetra and Tradegate spreads are normal, and the Coinbase BTC-EUR spread is about €20 (~5 bp). If SXR8 hits its stop, the fill would cost about €1 in fees plus ~15 bp slippage, which is already in the risk number. Nothing to execute.",
      "time": "2026-12-07T16:04:00+01:00"
+    },
+    {
+     "bullets": [
+      "APC.F and EURUSD have live quotes. SXR8 is still on Monday's Xetra close at 09:05 because the yfinance feed lags the open. The Coinbase BTC-EUR spread is about €5 (~1 bp). If SXR8 stops out, the cost is €1 plus ~15 bp, already inside the risk figure. Nothing to execute."
+     ],
+     "ic": "2026-12-08-am",
+     "ic_title": "Apex Horizon Capital — Investment Committee #22 (AM)",
+     "text": "APC.F and EURUSD have live quotes. SXR8 is still on Monday's Xetra close at 09:05 because the yfinance feed lags the open. The Coinbase BTC-EUR spread is about €5 (~1 bp). If SXR8 stops out, the cost is €1 plus ~15 bp, already inside the risk figure. Nothing to execute.",
+     "time": "2026-12-08T09:05:00+01:00"
     }
    ],
    "key": "tomas",
    "latest": {
     "bullets": [
-     "All three lines are live. Xetra and Tradegate spreads are normal, and the Coinbase BTC-EUR spread is about €20 (~5 bp). If SXR8 hits its stop, the fill would cost about €1 in fees plus ~15 bp slippage, which is already in the risk number. Nothing to execute."
+     "APC.F and EURUSD have live quotes. SXR8 is still on Monday's Xetra close at 09:05 because the yfinance feed lags the open. The Coinbase BTC-EUR spread is about €5 (~1 bp). If SXR8 stops out, the cost is €1 plus ~15 bp, already inside the risk figure. Nothing to execute."
     ],
-    "ic": "2026-12-07-pm",
-    "ic_title": "Apex Horizon Capital — Investment Committee #21 (PM)",
-    "text": "All three lines are live. Xetra and Tradegate spreads are normal, and the Coinbase BTC-EUR spread is about €20 (~5 bp). If SXR8 hits its stop, the fill would cost about €1 in fees plus ~15 bp slippage, which is already in the risk number. Nothing to execute.",
-    "time": "2026-12-07T16:04:00+01:00"
+    "ic": "2026-12-08-am",
+    "ic_title": "Apex Horizon Capital — Investment Committee #22 (AM)",
+    "text": "APC.F and EURUSD have live quotes. SXR8 is still on Monday's Xetra close at 09:05 because the yfinance feed lags the open. The Coinbase BTC-EUR spread is about €5 (~1 bp). If SXR8 stops out, the cost is €1 plus ~15 bp, already inside the risk figure. Nothing to execute.",
+    "time": "2026-12-08T09:05:00+01:00"
    },
    "name": "Tomas Rask",
    "role": "Execution",
